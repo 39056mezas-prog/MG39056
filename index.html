@@ -1,2027 +1,1344 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<script>document.documentElement.classList.add('js');</script>
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#030704">
-<title>Key Lime Maritime | Boat Removal &amp; Disposal — Florida, Minnesota, California</title>
-<meta name="description" content="Licensed direct provider for boat removal and disposal in Florida, Minnesota, and California. Starting at $50/ft. We remove, haul, and dispose of unwanted, abandoned, and junk boats statewide. All paperwork handled. One transaction — never see it again.">
-<link rel="canonical" href="https://www.keylimemaritime.com/">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/favicon.ico">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.keylimemaritime.com/">
-<meta property="og:title" content="Key Lime Maritime | Boat Removal &amp; Disposal — FL, MN, CA">
-<meta property="og:description" content="Licensed direct boat removal starting at $50/ft. We handle everything — towing, disposal, and all paperwork. One transaction, never see it again.">
-<meta property="og:image" content="https://www.keylimemaritime.com/og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Key Lime Maritime | Boat Removal — FL, MN, CA">
-<meta name="twitter:description" content="Licensed direct boat removal starting at $50/ft. One transaction, never see it again.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CK2VB0JXVN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CK2VB0JXVN');
+</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Commercial Painting Contractor Orange County | Lunar Painting | Laguna Hills, CA</title>
+<meta name="description" content="Lunar Painting is Orange County's trusted commercial painting contractor — apartment complexes, HOAs, and property managers. Licensed, insured, Sherwin Williams. Call (949) 592-7099." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://lunarpainting.com/" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Lunar Painting — Orange County Commercial Painting Contractor" />
+<meta property="og:description" content="Trusted by property managers across Orange County. Apartment complexes, HOAs, commercial properties." />
+<meta property="og:image" content="/heropainterstruckinfrontofapartmentbuilding.webp" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://lunarpainting.com",
+  "name": "Lunar Painting",
+  "telephone": "+19495927099",
+  "email": "lunarpainting1@gmail.com",
+  "url": "https://lunarpainting.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "25255 Cabot Rd, Suite #224",
+    "addressLocality": "Laguna Hills",
+    "addressRegion": "CA",
+    "postalCode": "92653",
+    "addressCountry": "US"
+  }
+}
+</script>
+
+<!-- Playfair Display — highly legible bold serif, wide glyphs, excellent at display sizes -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
 <style>
-/* ============================================================
+/* ===========================================
    TOKENS
-   ============================================================ */
+=========================================== */
 :root {
-  --navy:       oklch(12% 0.014 152);
-  --navy-mid:   oklch(17% 0.018 152);
-  --navy-deep:  oklch(7%  0.012 152);
-  --white:      oklch(99% 0.002 152);
-  --white-off:  oklch(97.4% 0.003 152);
-  --text-body:  oklch(17% 0.012 152);
-  --text-mid:   oklch(37% 0.010 152);
-  --text-muted: oklch(50% 0.008 152);
-  --lime:       oklch(75% 0.22 136);
-  --lime-dark:  oklch(51% 0.18 136);
-  --lime-pale:  oklch(96% 0.06 136);
-  --lime-vivid: oklch(79% 0.24 132);
-  --border:     oklch(90% 0.005 152);
-  --border-mid: oklch(85% 0.006 152);
-
-  /* Anton matches the bold condensed "KEY LIME" lettering from the logo —
-     it now carries every headline, number and button in the site,
-     one confident display voice, used consistently everywhere.
-     MARITIME gets its own upright, wide-tracked face for contrast — see .wm-maritime */
-  --font-display:   'Anton', 'Montserrat', sans-serif;
-  --font-maritime:  'Montserrat', sans-serif;
-  --font-body:      'Poppins', sans-serif;
-
-  --max-w: 1140px;
-  --px:    clamp(20px, 5vw, 52px);
-  --py-xl: clamp(88px, 12vw, 148px);
-  --py-lg: clamp(64px, 8vw, 108px);
-
-  --nav-h: 80px;
-
-  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
-  --ease-out-expo:  cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-spring:    cubic-bezier(0.34, 1.56, 0.64, 1);
+  --red:        #BE1E2D;
+  --red-dk:     #8a1220;
+  --red-glow:   #6b0d18;
+  --white:      #FFFFFF;
+  --snow:       #F7F6F3;
+  --ink:        #141210;
+  --ink-soft:   #1e1b18;
+  --mid:        #6B6A67;
+  --rule:       #E2E0DC;
+  --rule-dark:  rgba(255,255,255,0.10);
+  --ff-serif:   'Playfair Display', 'Times New Roman', Georgia, serif;
+  --ff-sans:    'Inter', system-ui, sans-serif;
+  --nav-h:      68px;
 }
 
-/* ============================================================
-   BASE
-   ============================================================ */
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
-  background: var(--white);
-  color: var(--text-body);
-  font-family: var(--font-body);
+  font-family: var(--ff-sans);
+  background: var(--ink);
+  color: var(--white);
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
   overflow-x: hidden;
-  font-optical-sizing: auto;
 }
-h1,h2,h3,h4 { text-wrap: balance; font-kerning: normal; }
-p { text-wrap: pretty; }
 img { display: block; max-width: 100%; }
-a { color: inherit; }
-button { font: inherit; }
-::selection { background: var(--lime); color: var(--navy-deep); }
-html { scrollbar-color: oklch(45% 0.01 152) var(--navy-deep); accent-color: var(--lime-dark); }
-input, textarea { caret-color: var(--lime-dark); }
-:focus-visible {
-  outline: 2px solid var(--lime-dark);
-  outline-offset: 3px;
-  border-radius: 4px;
-}
-/* Dark surfaces take the bright lime ring; lime-dark disappears on navy */
-nav :focus-visible, .nav-overlay :focus-visible, .hero :focus-visible, .how-section :focus-visible,
-.gallery-section :focus-visible, footer :focus-visible { outline-color: var(--lime); }
-.ico-ext { width: 0.85em; height: 0.85em; display: inline-block; vertical-align: -0.05em; flex-shrink: 0; }
+a { text-decoration: none; color: inherit; }
 
-/* ============================================================
-   NAV — dark, glassy
-   ============================================================ */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+/* ===========================================
+   STICKY NAV — hidden in hero, slides in on scroll
+=========================================== */
+#site-nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 300;
   height: var(--nav-h);
-  background: oklch(7% 0.012 152 / 0.92);
-  backdrop-filter: blur(20px) saturate(1.6);
-  -webkit-backdrop-filter: blur(20px) saturate(1.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(-8px);
+  pointer-events: none;
+  transition: opacity 0.4s ease, transform 0.4s ease, background 0.4s ease, backdrop-filter 0.4s ease;
+}
+#site-nav.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  background: rgba(14, 11, 9, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(255,255,255,0.06);
-  display: flex; align-items: center;
-  padding: 0 var(--px);
-  transition: background 0.3s var(--ease-out-quart);
 }
-nav.scrolled { background: oklch(6% 0.012 152 / 0.97); }
+
 .nav-inner {
-  max-width: var(--max-w); margin: 0 auto; width: 100%;
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1280px;
+  padding: 0 28px;
+  position: relative;
 }
-.nav-logo { text-decoration: none; display: flex; align-items: center; gap: 11px; min-width: 0; flex-shrink: 0; }
-.nav-logo-img {
-  width: 32px; height: 32px;
-  object-fit: contain;
-  flex-shrink: 0;
-}
-/* Split wordmark lockup: bold condensed "KEY LIME" over tiny tracked "MARITIME" —
-   mirrors the authority contrast from the brand's own truck-door signage */
-.nav-wordmark { display: flex; flex-direction: column; line-height: 1; }
-.nav-wordmark .wm-main {
-  font-family: var(--font-display);
-  font-size: 20px; letter-spacing: 0.3px;
-  color: white; text-transform: uppercase;
-}
-.nav-wordmark .wm-main em { color: var(--lime); font-style: normal; }
-.nav-wordmark .wm-maritime {
-  font-family: var(--font-maritime);
-  font-size: 8px; font-weight: 600;
-  letter-spacing: 3px; text-transform: uppercase;
-  color: rgba(255,255,255,0.5);
-  margin-top: 3px;
-}
-.footer-brand-name {
-  margin-bottom: 16px;
-}
-.footer-logo-row { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-.footer-logo-img {
-  width: 34px; height: 34px;
-  object-fit: contain;
-  flex-shrink: 0;
-  opacity: 0.9;
-}
-.footer-wm-main {
-  font-family: var(--font-display); font-size: 27px;
-  letter-spacing: 0.3px; color: white; text-transform: uppercase; line-height: 1;
-}
-.footer-wm-main em { color: var(--lime); font-style: normal; }
-.footer-wm-maritime {
-  display: flex; align-items: center; gap: 10px;
-  font-family: var(--font-maritime); font-size: 10.5px; font-weight: 600;
-  letter-spacing: 4px; text-transform: uppercase;
-  color: rgba(255,255,255,0.55);
-  margin-top: 6px;
-}
-.footer-wm-maritime::before { content: ''; width: 20px; height: 1px; background: var(--lime); opacity: 0.65; flex-shrink: 0; }
 
-.nav-links { display: flex; align-items: center; gap: clamp(14px, 2vw, 28px); list-style: none; }
+/* Logo — left on desktop, centered gesture */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  height: 38px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+.nav-logo:hover { opacity: 0.75; }
+.nav-logo img { height: 38px; width: auto; filter: brightness(0) invert(1); }
+
+/* Desktop links — centered in the available space */
+.nav-links {
+  display: none;
+  list-style: none;
+  gap: 40px;
+  align-items: center;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
 .nav-links a {
-  text-decoration: none; color: rgba(255,255,255,0.6);
-  font-size: 12px; font-weight: 500; letter-spacing: 0.3px;
-  transition: color 0.18s; white-space: nowrap;
-  position: relative; padding-bottom: 3px;
-}
-.nav-links a::after {
-  content: ''; position: absolute; left: 0; right: 100%; bottom: 0;
-  height: 1.5px; background: var(--lime);
-  transition: right 0.25s var(--ease-out-quart);
-}
-.nav-links a:hover { color: white; }
-.nav-links a.active { color: white; }
-.nav-links a.active::after { right: 0; }
-.nav-links li.nav-phone a::after { display: none; }
-.nav-cta {
-  background: var(--lime) !important; color: var(--navy) !important;
-  padding: 11px 22px !important; border-radius: 5px;
-  font-family: var(--font-display) !important;
-  font-weight: 400 !important; letter-spacing: 0.5px; font-size: 14px !important;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .12em;
   text-transform: uppercase;
-  transition: background 0.18s, transform 0.18s var(--ease-out-quart) !important;
+  color: rgba(255,255,255,0.65);
+  transition: color .2s;
 }
-.nav-cta::after { display: none; }
-.nav-cta:hover { background: var(--lime-dark) !important; color: white !important; transform: translateY(-1px); }
+.nav-links a:hover { color: var(--white); }
+.nav-phone {
+  display: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--red);
+  letter-spacing: .01em;
+  white-space: nowrap;
+  margin-left: auto;
+  transition: color .2s;
+}
+.nav-phone:hover { opacity: .8; }
 
-.nav-hamburger {
-  display: none; background: none; border: none; cursor: pointer;
-  padding: 15px 13px; margin: -15px -13px; color: white;
-  flex-direction: column; gap: 5px; align-items: center; flex-shrink: 0;
-}
-.nav-hamburger span {
-  display: block; width: 22px; height: 1.5px;
-  background: currentColor; border-radius: 2px;
-  transition: transform 0.25s var(--ease-out-quart), opacity 0.2s;
-}
-.nav-hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-.nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
-.nav-hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-/* Mobile overlay — layered gradient (not flat) so it reads as depth, not a blank
-   panel, and an active-section dot so people can see where they are when they open it */
-.nav-overlay {
-  display: none; position: fixed; inset: var(--nav-h) 0 0 0; z-index: 800;
-  background:
-    radial-gradient(circle at 16% 6%, oklch(75% 0.22 136 / 0.16), transparent 42%),
-    radial-gradient(circle at 100% 100%, oklch(75% 0.22 136 / 0.09), transparent 55%),
-    linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 55%, var(--navy-mid) 100%);
-  padding: 36px var(--px) 28px; flex-direction: column; gap: 0;
-  overflow-y: auto;
-}
-.nav-overlay.open { display: flex; }
-.nav-overlay a {
-  text-decoration: none; color: rgba(255,255,255,0.75);
-  font-size: 23px; font-weight: 400;
-  font-family: var(--font-display); letter-spacing: 0.5px; text-transform: uppercase;
-  padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.07);
-  transition: color 0.18s, gap 0.18s;
-  display: flex; align-items: center; gap: 0;
-}
-.nav-overlay a::before {
-  content: ''; width: 0px; height: 6px; border-radius: 50%;
-  background: var(--lime); flex-shrink: 0; opacity: 0;
-  transition: width 0.22s var(--ease-out-quart), opacity 0.22s, margin-right 0.22s;
-}
-.nav-overlay a.active { color: var(--lime); }
-.nav-overlay a.active::before { width: 6px; opacity: 1; margin-right: 12px; }
-.nav-overlay a:hover { color: var(--lime); }
-.nav-overlay .ov-cta {
-  margin-top: 26px; background: var(--lime); color: var(--navy);
-  justify-content: center; padding: 18px; border-radius: 10px;
-  font-size: 16px; border-bottom: none; font-weight: 400;
-}
-.nav-overlay .ov-cta::before { display: none; }
-.nav-overlay .ov-cta:hover { color: var(--navy); background: var(--lime-vivid); }
-.nav-overlay-social {
-  margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08);
-  display: flex; align-items: center; gap: 12px;
-}
-.nav-overlay-social span { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-right: 4px; }
-.social-icon {
-  width: 40px; height: 40px; border-radius: 50%;
-  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1);
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  color: white; transition: background 0.18s, color 0.18s, transform 0.18s var(--ease-out-quart);
-  text-decoration: none;
-}
-.social-icon svg { width: 17px; height: 17px; }
-.social-icon:hover { background: var(--lime); color: var(--navy); transform: translateY(-2px); }
-/* Override the more-specific .nav-overlay a rules (padding/border/hover-color)
-   so the round icon button isn't squashed or made invisible on hover */
-.nav-overlay a.social-icon { padding: 0; border-bottom: none; font-size: 0; }
-.nav-overlay a.social-icon::before { display: none; }
-.nav-overlay a.social-icon:hover { color: var(--navy); }
-
-/* ============================================================
-   HERO — dark navy, full bleed photo, staged entrance
-   ============================================================ */
+/* ===========================================
+   HERO — full viewport, centered, dark red overlay
+=========================================== */
 .hero {
-  position: relative; min-height: 100svh;
-  display: flex; align-items: center;
-  background: var(--navy); overflow: hidden;
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow: hidden;
+  padding: 0 0 80px;
 }
-.hero-photo {
-  position: absolute; inset: 0;
-  background-image: url('sailboatowtruck.jpg');
-  background-size: cover; background-position: center 40%;
-  opacity: 0.52;
-  transform: scale(1.08);
-  transition: transform 9s var(--ease-out-expo);
+
+/* Real photo background */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  z-index: 0;
 }
-.hero-photo.loaded { transform: scale(1); }
-.hero-vignette {
-  position: absolute; inset: 0;
+
+/* Dark crimson gradient over the photo — brand red feels */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
   background:
-    linear-gradient(to right, oklch(12% 0.014 152 / 0.97) 28%, oklch(12% 0.014 152 / 0.52) 64%, oklch(12% 0.014 152 / 0.16) 100%),
-    linear-gradient(to top,   oklch(12% 0.014 152 / 0.98) 0%, transparent 42%);
+    linear-gradient(
+      165deg,
+      rgba(90, 8, 16, 0.82) 0%,
+      rgba(50, 4, 10, 0.75) 35%,
+      rgba(20, 2, 5, 0.70) 60%,
+      rgba(10, 1, 3, 0.88) 100%
+    );
 }
-.hero-glow {
-  position: absolute; top: -250px; right: -180px;
-  width: 1000px; height: 1000px; border-radius: 50%;
-  background: radial-gradient(circle, oklch(7% 0.012 152 / 0.65) 0%, oklch(7% 0.012 152 / 0.3) 50%, transparent 72%);
+
+/* Subtle grain texture for depth */
+.hero-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  background-size: 256px 256px;
+  opacity: 0.35;
   pointer-events: none;
 }
-.hero-grain {
-  position: absolute; inset: 0; z-index: 7;
-  pointer-events: none; opacity: 0.055;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 300px 300px;
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 860px;
+  width: 100%;
+  margin: 0 auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px 24px 80px;
 }
-.hero-inner {
-  position: relative; z-index: 10;
-  max-width: calc(var(--max-w) + var(--px) * 2); margin: 0 auto; width: 100%;
-  padding: calc(var(--nav-h) + 64px) var(--px) 120px;
+
+/* ===========================================
+   HERO NAV — logo + links embedded at top of hero
+=========================================== */
+.hero-nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(28px, 6vw, 48px) clamp(24px, 4vw, 48px) 0;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
 }
-@keyframes heroIn {
-  from { opacity: 0; transform: translateY(24px); }
-  to   { opacity: 1; transform: translateY(0); }
+.hero-nav-logo {
+  display: flex;
+  align-items: center;
+  height: clamp(44px, 11vw, 68px);
+  margin-bottom: clamp(16px, 3vw, 22px);
+  cursor: pointer;
+  transition: opacity 0.2s;
 }
-.hero h1 {
-  font-family: var(--font-display);
+.hero-nav-logo:hover { opacity: 0.75; }
+.hero-nav-logo img {
+  height: clamp(44px, 11vw, 68px);
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+.hero-nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 5vw, 48px);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.hero-nav-links a {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.hero-nav-links a:hover { color: rgba(255,255,255,0.9); }
+
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.45);
+  margin-bottom: 20px;
+  animation: fadeDown .9s .1s cubic-bezier(.16,1,.3,1) both;
+}
+
+.hero-h1 {
+  font-family: var(--ff-serif);
+  font-size: clamp(46px, 9vw, 96px);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -.02em;
+  color: var(--white);
+  margin-bottom: 24px;
+  animation: fadeDown .9s .18s cubic-bezier(.16,1,.3,1) both;
+}
+.hero-h1 em {
   font-style: italic;
-  font-size: clamp(56px, 10.5vw, 116px);
-  font-weight: 400; line-height: 0.88;
-  letter-spacing: -0.01em; color: white;
-  margin-bottom: 34px; max-width: 15ch;
+  font-weight: 700;
+  color: rgba(255,255,255,.65);
 }
-.hero h1 span { display: block; opacity: 0; transform: translateY(24px); animation: heroIn 0.85s var(--ease-out-expo) both; }
-.hero h1 .l1 { animation-delay: 0.2s; }
-.hero h1 .accent { color: var(--lime-vivid); font-size: 1.05em; animation-delay: 0.32s; }
-.hero h1 .dim {
-  color: rgba(255,255,255,0.44); font-weight: 400;
-  font-size: 0.4em; letter-spacing: 0.08em; text-transform: uppercase;
-  margin-top: 8px; animation-delay: 0.44s;
-}
+
 .hero-sub {
-  font-size: clamp(15px, 1.8vw, 18px);
-  color: rgba(255,255,255,0.72);
-  font-weight: 300; line-height: 1.75;
-  max-width: 42ch; letter-spacing: 0.01em;
-  margin-bottom: 40px;
-  opacity: 0; animation: heroIn 0.8s var(--ease-out-expo) 0.56s both;
-}
-.hero-actions {
-  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
-  margin-bottom: 40px;
-  opacity: 0; animation: heroIn 0.8s var(--ease-out-expo) 0.68s both;
+  font-size: clamp(15px, 2vw, 17px);
+  font-weight: 300;
+  line-height: 1.75;
+  color: rgba(255,255,255,.55);
+  max-width: 500px;
+  margin: 0 auto 44px;
+  animation: fadeDown .9s .26s cubic-bezier(.16,1,.3,1) both;
 }
 
-.btn-primary {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: var(--lime); color: var(--navy);
-  padding: 18px 40px; border-radius: 5px; border: none;
-  font-family: var(--font-display); font-style: normal; font-size: 16px;
-  font-weight: 400; letter-spacing: 1.5px; text-transform: uppercase;
-  text-decoration: none; cursor: pointer;
-  transition: background 0.18s var(--ease-out-quart), transform 0.18s var(--ease-out-quart), box-shadow 0.18s;
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--red);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  padding: 17px 38px;
+  border-radius: 2px;
+  transition: background .2s, transform .15s, box-shadow .2s;
+  animation: fadeDown .9s .34s cubic-bezier(.16,1,.3,1) both;
 }
-.btn-primary:hover {
-  background: var(--lime-dark); color: white;
+.hero-cta:hover {
+  background: var(--red-dk);
   transform: translateY(-2px);
-  box-shadow: 0 12px 48px oklch(57% 0.19 136 / 0.5);
+  box-shadow: 0 12px 40px rgba(190,30,45,0.4);
 }
-.btn-ghost {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: transparent; color: rgba(255,255,255,0.65);
-  padding: 15px 24px; border-radius: 8px;
-  border: 1.5px solid rgba(255,255,255,0.18);
-  font-family: var(--font-body); font-size: 14px; font-weight: 500;
-  text-decoration: none; cursor: pointer;
-  transition: border-color 0.18s, color 0.18s, background 0.18s;
+.hero-phone {
+  font-size: 13px;
+  color: rgba(255,255,255,.4);
+  margin-top: 16px;
+  animation: fadeDown .9s .46s cubic-bezier(.16,1,.3,1) both;
 }
-.btn-ghost:hover {
-  border-color: rgba(255,255,255,0.45); color: white;
-  background: rgba(255,255,255,0.05);
+.hero-phone a {
+  color: rgba(255,255,255,.65);
+  border-bottom: 1px solid rgba(255,255,255,.25);
+  padding-bottom: 1px;
+  transition: color .2s, border-color .2s;
 }
+.hero-phone a:hover { color: var(--white); border-color: rgba(255,255,255,.6); }
 
-/* Slim credential strip — replaces the old boxed quote form in the hero.
-   Reinforces trust without turning the hero into a lead-capture funnel. */
-.hero-creds {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px;
-  padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.14);
-  max-width: 640px;
-  opacity: 0; animation: heroIn 0.8s var(--ease-out-expo) 0.8s both;
-}
-.hero-cred {
-  display: flex; align-items: center; gap: 8px;
-  font-size: 12.5px; color: rgba(255,255,255,0.55); white-space: nowrap;
-}
-.hero-cred strong { color: white; font-weight: 600; letter-spacing: 0.2px; }
-.hero-cred-dot { width: 3px; height: 3px; border-radius: 50%; background: rgba(255,255,255,0.28); flex-shrink: 0; }
-
+/* Scroll indicator */
 .hero-scroll {
-  position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
-  z-index: 10; display: flex; flex-direction: column; align-items: center; gap: 6px;
-  color: rgba(255,255,255,0.36); cursor: pointer;
-  opacity: 0; animation: heroIn 1s var(--ease-out-expo) 1.15s both;
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: .4;
+  animation: fadeDown 1.2s .6s both;
+}
+.hero-scroll span {
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.6);
 }
 .hero-scroll-line {
-  width: 1px; height: 48px;
-  background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.52));
-  animation: scrollPulse 2s ease infinite;
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.5), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
 }
-@keyframes scrollPulse { 0%,100%{opacity:0.3;} 50%{opacity:1;} }
+@keyframes scrollPulse { 0%,100%{opacity:.4;transform:scaleY(1)} 50%{opacity:.9;transform:scaleY(1.15)} }
 
-/* ============================================================
-   CREDENTIALS — replaces the old "trust bar". A proper section:
-   stats as clean typography, verifications as popping seal badges
-   (not blocks). This is the site's proof-of-work centerpiece.
-   ============================================================ */
-.credentials-section {
+/* ===========================================
+   RED DIVIDER BAR — separates hero from body
+=========================================== */
+.red-bar {
+  width: 100%;
+  background: var(--red);
+  padding: 0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+.red-bar-inner {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 18px 0;
+  white-space: nowrap;
+  animation: marqueeScroll 28s linear infinite;
+  will-change: transform;
+}
+.red-bar-inner:hover { animation-play-state: paused; }
+.red-bar-item {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.85);
+  padding: 0 32px;
+  flex-shrink: 0;
+}
+.red-bar-dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.4);
+  flex-shrink: 0;
+}
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ===========================================
+   SHARED CARD / SECTION STYLES
+=========================================== */
+.page-body {
+  background: var(--ink);
+}
+
+.card-section {
+  background: var(--snow);
+  color: var(--ink);
+  border-radius: 3px;
+  margin: 24px;
+  overflow: hidden;
+}
+.card-section-dark {
+  background: var(--ink-soft);
+  color: var(--white);
+  border-radius: 3px;
+  margin: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.06);
+}
+.card-inner {
+  padding: clamp(40px, 6vw, 80px) clamp(28px, 5vw, 72px);
+}
+
+#services .card-inner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+#services .card-inner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1533628635777-112b2239b1c7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d2hpdGUlMjB3YWxsJTIwdGV4dHVyZXxlbnwwfHwwfHx8MA%3D%3D') center / cover no-repeat;
+  opacity: 0.30;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 14px;
+  display: block;
+}
+.section-h2 {
+  font-family: var(--ff-serif);
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -.02em;
+  color: inherit;
+  margin-bottom: 18px;
+}
+.section-h2 em { font-style: italic; font-weight: 700; color: var(--red); }
+.section-body {
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--mid);
+  max-width: 540px;
+  margin-bottom: 36px;
+}
+
+/* ===========================================
+   ABOUT / COMMERCIAL CARD
+=========================================== */
+.about-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.about-photo {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+}
+.about-text { padding: clamp(36px, 5vw, 64px) clamp(28px, 5vw, 64px); }
+
+.pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 32px;
+  border-top: 1px solid var(--rule);
+}
+.pillar {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 0 16px;
+  align-items: start;
+}
+.pillar-num {
+  font-family: var(--ff-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--rule);
+  line-height: 1.4;
+}
+.pillar-title { font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+.pillar-desc { font-size: 13px; font-weight: 300; line-height: 1.7; color: var(--mid); }
+
+/* ===========================================
+   STATS CARD — dark card
+=========================================== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: rgba(255,255,255,.07);
+}
+.stat-cell {
+  background: var(--ink-soft);
+  padding: clamp(28px, 4vw, 48px) clamp(24px, 3.5vw, 40px);
+}
+.stat-num {
+  font-family: var(--ff-serif);
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.stat-label {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: rgba(255,255,255,.4);
+}
+
+/* ===========================================
+   SERVICES CARD
+=========================================== */
+.svc-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+}
+.svc-card {
   background: var(--white);
-  border-bottom: 1px solid var(--border);
-  padding: var(--py-lg) var(--px);
+  padding: clamp(28px, 4vw, 48px);
 }
-.credentials-inner { max-width: var(--max-w); margin: 0 auto; }
-.credentials-head { max-width: 620px; margin-bottom: 56px; }
-
-.cstats {
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  gap: 28px; margin-bottom: 60px;
+.svc-card:first-child { border-bottom: 2px solid var(--snow); }
+.svc-flag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 10px;
 }
-.cstat { padding-top: 16px; border-top: 2px solid var(--border); }
-.cstat-n {
-  font-family: var(--font-display);
-  font-size: clamp(36px, 4.4vw, 54px);
-  font-weight: 400; color: var(--navy);
-  line-height: 1; margin-bottom: 8px;
-  font-variant-numeric: tabular-nums;
+.svc-title {
+  font-family: var(--ff-serif);
+  font-size: clamp(22px, 3.5vw, 30px);
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  margin-bottom: 12px;
+  line-height: 1.1;
 }
-.cstat-n em { color: var(--lime-dark); font-style: normal; }
-.cstat-l {
-  font-size: 11px; font-weight: 500;
-  letter-spacing: 1.5px; text-transform: uppercase;
-  color: var(--text-muted); line-height: 1.4;
-}
-
-/* Seal badges — icon-in-a-medallion with a slow rotating tick ring,
-   the section's signature detail. Pops on hover, pauses its spin. */
-.seals-row {
-  display: flex; flex-wrap: wrap; justify-content: center;
-  gap: clamp(30px, 4vw, 64px);
-  padding-top: 52px; border-top: 1px solid var(--border);
-}
-.seal { display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; width: 172px; }
-.seal-badge { position: relative; width: 90px; height: 90px; margin-bottom: 18px; }
-.seal-ring { position: absolute; inset: 0; animation: sealSpin 30s linear infinite; }
-.seal:nth-child(2) .seal-ring { animation-duration: 34s; animation-direction: reverse; }
-.seal:nth-child(3) .seal-ring { animation-duration: 38s; }
-.seal-ring circle { fill: none; stroke: var(--lime-dark); stroke-width: 1.3; stroke-dasharray: 3 7; opacity: 0.4; }
-.seal-icon {
-  position: absolute; inset: 12px; border-radius: 50%;
-  background: radial-gradient(circle at 32% 26%, oklch(82% 0.17 136), oklch(68% 0.2 136));
-  border: 2px solid var(--lime);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--navy);
-  box-shadow: 0 10px 26px oklch(57% 0.19 136 / 0.32), inset 0 1px 0 rgba(255,255,255,0.4);
-  transition: transform 0.4s var(--ease-spring), box-shadow 0.3s;
-}
-.seal-icon svg { width: 28px; height: 28px; }
-.seal-icon.is-score { font-family: var(--font-display); font-size: 25px; }
-.seal:hover .seal-icon { transform: translateY(-5px) rotate(-6deg); box-shadow: 0 18px 36px oklch(57% 0.19 136 / 0.4), inset 0 1px 0 rgba(255,255,255,0.4); }
-.seal:hover .seal-ring { animation-play-state: paused; }
-.seal-name { font-family: var(--font-display); font-size: 15px; letter-spacing: 0.3px; color: var(--text-body); margin-bottom: 4px; }
-.seal-sub { font-size: 11.5px; color: var(--lime-dark); font-weight: 600; letter-spacing: 0.4px; }
-.seal-sub .arrow { display: inline-block; transition: transform 0.18s; }
-.seal:hover .seal-sub .arrow { transform: translate(2px, -2px); }
-@keyframes sealSpin { to { transform: rotate(360deg); } }
-
-/* ============================================================
-   SECTION SHARED
-   ============================================================ */
-.section { padding: var(--py-xl) var(--px); }
-.section-inner { max-width: var(--max-w); margin: 0 auto; }
-h2.section-title {
-  font-family: var(--font-display);
-  font-size: clamp(40px, 6.2vw, 68px);
-  font-weight: 400; line-height: 0.96;
-  letter-spacing: 0.2px; color: var(--text-body);
+.svc-desc {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--mid);
   margin-bottom: 20px;
 }
-.section-desc {
-  font-size: 16px; color: var(--text-muted);
-  line-height: 1.8; max-width: 52ch; font-weight: 300;
+.svc-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.svc-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--ink);
+  line-height: 1.5;
+}
+.svc-list li::before {
+  content: '';
+  width: 12px;
+  height: 1.5px;
+  background: var(--red);
+  flex-shrink: 0;
+  margin-top: 8px;
 }
 
-/* ============================================================
-   HOW IT WORKS — dark navy mid-tone
-   ============================================================ */
-.how-section { background: var(--navy-mid); overflow: hidden; }
-.how-inner {
-  max-width: calc(var(--max-w) + var(--px) * 2); margin: 0 auto;
-  padding: var(--py-xl) var(--px);
+/* ===========================================
+   WORK PHOTO GRID CARD
+=========================================== */
+.work-header { padding: clamp(36px, 5vw, 56px) clamp(28px, 5vw, 64px) 28px; }
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  padding: 0 3px 3px;
 }
-.how-top {
-  display: flex; justify-content: space-between; align-items: flex-end;
-  gap: 40px; margin-bottom: 56px;
+.pg-item {
+  overflow: hidden;
+  background: var(--ink);
+  cursor: pointer;
 }
-.how-top h2.section-title { color: white; font-size: clamp(44px, 6.6vw, 80px); line-height: 0.92; }
-.how-top .section-desc { color: rgba(255,255,255,0.5); }
-/* The wipe clips the <img>, never the observed container: Chrome treats a
-   fully clipped target as off-screen, so a clipped container never reveals.
-   The container keeps a dark fill so the slot reads as reserved while loading. */
-.how-photo-strip {
-  width: 100%; height: clamp(260px, 30vw, 400px); position: relative;
-  border-radius: 10px; overflow: hidden;
-  margin-bottom: 64px;
-  background: var(--navy);
+.pg-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 1;
+  display: block;
+  transition: transform .7s cubic-bezier(.25,.46,.45,.94), filter .4s;
+  filter: brightness(.92) saturate(.9);
 }
-.how-photo-strip img {
-  width: 100%; height: 100%; object-fit: cover;
-  object-position: center 55%;
-  filter: saturate(0.85) brightness(0.82);
-  transition: clip-path 1.1s var(--ease-out-expo);
+.pg-item:hover img {
+  transform: scale(1.05);
+  filter: brightness(1) saturate(1);
 }
-.js .how-photo-strip:not(.visible) img { clip-path: inset(0 100% 0 0); }
-.how-photo-strip::before {
-  content: ''; position: absolute; inset: 0; z-index: 1;
-  background: linear-gradient(
-    to right,
-    var(--navy-mid) 0%,
-    transparent 10%,
-    transparent 90%,
-    var(--navy-mid) 100%
-  );
+.pg-tall { grid-row: span 2; }
+.pg-tall img { aspect-ratio: auto; height: 100%; }
+
+/* ===========================================
+   PULL QUOTE CARD — dark
+=========================================== */
+.quote-card {
+  background: var(--red-glow);
+  border-radius: 3px;
+  margin: 0 24px;
+  padding: clamp(48px, 7vw, 88px) clamp(28px, 5vw, 80px);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
 }
-.how-photo-strip::after {
-  content: ''; position: absolute; inset: 0; z-index: 1;
-  background: linear-gradient(to bottom, transparent 50%, oklch(17% 0.018 152 / 0.85) 100%);
+.quote-card::before {
+  content: '\201C';
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--ff-serif);
+  font-size: 260px;
+  font-weight: 900;
+  color: rgba(255,255,255,.04);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
 }
-.steps-list {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid rgba(255,255,255,0.09);
+.quote-text {
+  font-family: var(--ff-serif);
+  font-size: clamp(24px, 4.5vw, 44px);
+  font-weight: 700;
+  font-style: italic;
+  color: rgba(255,255,255,.9);
+  line-height: 1.4;
+  max-width: 720px;
+  margin: 0 auto 24px;
+  position: relative;
+  z-index: 1;
 }
-.step-item {
-  padding: 52px 40px 52px 0;
-  border-bottom: 1px solid rgba(255,255,255,0.09);
+.quote-attr {
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.35);
+  position: relative;
+  z-index: 1;
 }
-.step-item + .step-item { padding-left: 40px; border-left: 1px solid rgba(255,255,255,0.09); }
-.step-n {
-  font-family: var(--font-display); font-weight: 400;
-  font-size: 150px; line-height: 1; color: rgba(255,255,255,0.13);
-  margin-bottom: 12px; display: block;
-  font-variant-numeric: tabular-nums;
-  transition: color 0.35s var(--ease-out-quart);
+
+/* ===========================================
+   REVIEWS — 3 cards in a row card
+=========================================== */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin-top: 28px;
 }
-.step-item:hover .step-n { color: oklch(75% 0.22 136 / 0.44); }
-.step-item h3 {
-  font-family: var(--font-display); font-size: 22px; font-weight: 400;
-  color: white; letter-spacing: 0.2px;
+.review-card {
+  background: var(--white);
+  padding: clamp(24px, 3.5vw, 36px);
+}
+.review-stars {
+  color: var(--red);
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+.review-text {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.review-name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+.review-source { font-size: 11px; color: var(--mid); }
+
+/* ===========================================
+   CTA CARD — full red
+=========================================== */
+.cta-card {
+  background: var(--red);
+  border-radius: 3px;
+  margin: 0 24px;
+  padding: clamp(56px, 8vw, 100px) clamp(28px, 5vw, 80px);
+  text-align: center;
+}
+.cta-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.45);
+  margin-bottom: 16px;
+}
+.cta-h2 {
+  font-family: var(--ff-serif);
+  font-size: clamp(32px, 6vw, 60px);
+  font-weight: 800;
+  letter-spacing: -.02em;
+  color: var(--white);
+  line-height: 1.05;
   margin-bottom: 12px;
 }
-.step-item p { font-size: 14px; color: rgba(255,255,255,0.48); line-height: 1.75; max-width: 26ch; font-weight: 300; }
+.cta-phone {
+  display: block;
+  font-family: var(--ff-sans);
+  font-size: clamp(28px, 5.5vw, 52px);
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -.01em;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.cta-hours {
+  font-size: 13px;
+  color: rgba(255,255,255,.5);
+  margin-bottom: 36px;
+}
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.25);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: .02em;
+  padding: 14px 32px;
+  border-radius: 2px;
+  transition: background .2s, border-color .2s;
+}
+.cta-btn:hover { background: rgba(255,255,255,.2); border-color: rgba(255,255,255,.45); }
 
-/* ============================================================
-   SERVICES — white, image + list
-   ============================================================ */
-.services-section { background: var(--white); border-top: 1px solid var(--border); }
-.services-layout {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 80px; align-items: center;
+/* ===========================================
+   FOOTER
+=========================================== */
+.site-footer {
+  background: var(--ink);
+  border-top: 1px solid rgba(255,255,255,.06);
+  padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 64px) 32px;
+  color: rgba(255,255,255,.45);
 }
-.services-figure { position: relative; min-width: 0; }
-.services-visual {
-  position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 4/5;
-  background: var(--navy-mid);
-  transition: clip-path 1s var(--ease-out-expo);
-}
-.js .services-figure:not(.visible) .services-visual { clip-path: inset(0 0 0 100%); }
-.services-visual img {
-  width: 100%; height: 100%; object-fit: cover;
-  filter: saturate(0.82) brightness(0.9);
-  transition: transform 0.7s var(--ease-out-quart), filter 0.4s;
-}
-.services-visual:hover img { transform: scale(1.04); filter: saturate(0.95) brightness(0.95); }
-.services-badge {
-  position: absolute; bottom: 24px; left: 24px;
-  background: var(--lime); color: var(--navy);
-  font-family: var(--font-display); font-size: 13px;
-  font-weight: 400; letter-spacing: 0.5px; text-transform: uppercase;
-  padding: 8px 16px; border-radius: 6px;
-}
-.services-img2 {
-  position: absolute; top: 28px; right: -28px; z-index: 2;
-  width: 168px; aspect-ratio: 4/3; border-radius: 12px; overflow: hidden;
-  border: 4px solid var(--white);
-  background: var(--navy-mid);
-  box-shadow: 0 12px 32px oklch(12% 0.014 152 / 0.22);
-  transition: opacity 0.5s var(--ease-out-expo) 0.55s, transform 0.6s var(--ease-out-expo) 0.55s;
-}
-.js .services-figure:not(.visible) .services-img2 { opacity: 0; transform: translateY(12px); }
-.services-img2 img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.8); }
-
-.services-list { margin-top: 40px; }
-.service-row {
-  display: flex; align-items: flex-start; gap: 20px;
-  padding: 24px 0; border-bottom: 1px solid var(--border);
-  transition: transform 0.2s var(--ease-out-quart);
-  cursor: default;
-}
-.service-row:first-child { border-top: 1px solid var(--border); }
-.service-row:hover { transform: translateX(10px); }
-.service-icon {
-  width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
-  background: var(--lime-pale); border: 1.5px solid var(--lime);
-  color: var(--lime-dark);
-  display: flex; align-items: center; justify-content: center;
-}
-.service-icon svg { width: 21px; height: 21px; }
-.service-text h3 { font-family: var(--font-display); font-size: 19px; font-weight: 400; letter-spacing: 0.2px; color: var(--text-body); margin-bottom: 5px; }
-.service-text p { font-size: 13px; color: var(--text-muted); line-height: 1.65; font-weight: 300; }
-
-.states-row {
-  margin-top: 32px; display: flex; align-items: center; gap: 16px;
-  padding: 18px 22px; background: var(--white-off);
-  border: 1px solid var(--border); border-radius: 10px;
-}
-.states-label { font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; }
-.states-badges { display: flex; gap: 8px; }
-.state-badge {
-  background: var(--navy); color: white;
-  font-family: var(--font-display); font-size: 13px;
-  font-weight: 400; letter-spacing: 1px;
-  padding: 6px 14px; border-radius: 4px;
-}
-
-/* ============================================================
-   GALLERY GRID — full grid, all photos, converging reveal
-   ============================================================ */
-.gallery-section {
-  background: var(--navy-mid);
-  padding: var(--py-lg) var(--px);
-  overflow-x: clip;
-}
-.gallery-section-inner {
-  max-width: var(--max-w); margin: 0 auto;
-}
-.gallery-header {
-  display: flex; align-items: flex-end; justify-content: space-between;
-  gap: 24px; margin-bottom: 40px;
-}
-.gallery-header h2.section-title { color: white; margin-bottom: 10px; }
-.gallery-header .section-desc { color: rgba(255,255,255,0.5); margin-bottom: 0; }
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-auto-rows: 240px;
-  gap: 8px;
-}
-.gallery-grid-item { overflow: hidden; position: relative; border-radius: 10px; }
-.gallery-grid-item.wide { grid-column: span 2; }
-.gallery-grid-item img {
-  width: 100%; height: 100%; object-fit: cover;
-  filter: saturate(0.88) brightness(0.88);
-  transition: transform 0.6s var(--ease-out-quart), filter 0.4s;
-}
-.gallery-grid-item:hover img { transform: scale(1.09); filter: saturate(1.06) brightness(0.92); }
-.gallery-grid-caption {
-  position: absolute; bottom: 10px; left: 10px;
-  background: rgba(255,255,255,0.9);
-  color: var(--navy); font-size: 11px; font-weight: 600;
-  letter-spacing: 1px; text-transform: uppercase;
-  padding: 4px 10px; border-radius: 4px;
-  font-family: var(--font-body);
-}
-/* Converging reveal — images slide in from opposite sides and meet in the middle */
-.js .gallery-left, .js .gallery-right {
-  opacity: 0;
-  transition: opacity 0.85s var(--ease-out-expo), transform 0.85s var(--ease-out-expo);
-}
-.js .gallery-left  { transform: translateX(-64px); }
-.js .gallery-right { transform: translateX(64px); }
-.js .gallery-left.visible, .js .gallery-right.visible { opacity: 1; transform: translateX(0); }
-
-@media (max-width: 1023px) {
-  .gallery-grid { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 220px; }
-  .gallery-grid-item.wide { grid-column: span 2; }
-}
-@media (max-width: 767px) {
-  .gallery-section { padding: 48px var(--px); }
-  .gallery-header { flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 28px; }
-  .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 172px; gap: 5px; }
-  .gallery-grid-item.wide { grid-column: span 2; }
-  .gallery-grid-item { border-radius: 8px; }
-  .js .gallery-left  { transform: translateX(-34px); }
-  .js .gallery-right { transform: translateX(34px); }
-}
-@media (max-width: 479px) {
-  .gallery-grid { grid-auto-rows: 140px; }
-}
-
-/* ============================================================
-   TESTIMONIALS — light, clean, cards pop in
-   ============================================================ */
-.testimonials-section { background: var(--white-off); padding: var(--py-xl) var(--px); }
-.testimonials-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 20px; margin-top: 56px;
-}
-.testimonial {
-  background: var(--white); border: 1px solid var(--border);
-  border-radius: 16px; padding: 32px 28px;
-  display: flex; flex-direction: column;
-  transition: box-shadow 0.25s var(--ease-out-quart), transform 0.25s var(--ease-out-quart);
-}
-.testimonial:hover { box-shadow: 0 20px 64px oklch(15% 0.014 152 / 0.13); transform: translateY(-6px); }
-.testimonial-body {
-  font-size: 15px; color: var(--text-body); line-height: 1.75;
-  font-weight: 300; flex: 1; margin-bottom: 28px;
-  position: relative; padding-top: 32px;
-}
-.testimonial-body::before {
-  content: open-quote;
-  position: absolute; top: -8px; left: -4px;
-  font-family: Georgia, 'Times New Roman', serif; font-size: 72px; font-weight: 700;
-  color: var(--lime); opacity: 0.18; line-height: 1;
-  pointer-events: none; user-select: none;
-}
-.testimonial-author { display: flex; align-items: center; gap: 14px; }
-.author-init {
-  width: 40px; height: 40px; border-radius: 50%;
-  background: var(--navy); color: white;
-  font-family: var(--font-display); font-size: 16px; font-weight: 400;
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-.author-name { font-family: var(--font-display); font-size: 15px; font-weight: 400; letter-spacing: 0.2px; color: var(--text-body); margin-bottom: 2px; }
-.author-detail { font-size: 12px; color: var(--text-muted); }
-
-/* ============================================================
-   QUOTE SECTION — white with dark form bg
-   ============================================================ */
-.quote-section { background: var(--white); border-top: 1px solid var(--border); }
-.quote-layout {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 80px; align-items: stretch;
-}
-.quote-photo {
-  position: relative; border-radius: 20px; overflow: hidden; min-height: 560px;
-  min-width: 0;
-  background-color: var(--navy-mid);
-  background-image: url('oldblueboat.png');
-  background-size: cover; background-position: center 40%;
-}
-.quote-photo img { display: none; }
-.quote-photo-overlay {
-  position: absolute; inset: 0;
-  background: linear-gradient(
-    to top,
-    oklch(12% 0.014 152 / 0.96) 0%,
-    oklch(12% 0.014 152 / 0.72) 40%,
-    oklch(12% 0.014 152 / 0.38) 75%,
-    oklch(12% 0.014 152 / 0.15) 100%
-  );
-}
-.quote-photo-text {
-  position: absolute; bottom: 0; left: 0; right: 0; padding: 32px;
-}
-.quote-photo-text h2.section-title { color: white; font-size: clamp(32px, 3.8vw, 46px); margin-bottom: 10px; }
-.quote-sub { font-size: 14px; color: rgba(255,255,255,0.5); margin-bottom: 24px; font-weight: 300; line-height: 1.6; }
-.perks { display: flex; flex-direction: column; gap: 12px; }
-.perk { display: flex; align-items: center; gap: 12px; font-size: 13px; color: rgba(255,255,255,0.7); font-weight: 300; }
-.perk-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--lime); flex-shrink: 0; }
-
-.form-box {
-  background: var(--white); border: 1px solid var(--border);
-  border-radius: 20px; padding: 40px 36px;
-  min-width: 0;
-}
-.form-title { font-family: var(--font-display); font-size: 26px; font-weight: 400; letter-spacing: 0.2px; color: var(--text-body); margin-bottom: 4px; }
-.form-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 28px; font-weight: 300; }
-.chips-label { font-size: 11px; color: var(--text-muted); margin-bottom: 10px; font-weight: 500; }
-.form-error {
-  display: none; margin-top: 14px; padding: 12px 14px; border-radius: 8px;
-  background: oklch(96% 0.03 25); border: 1px solid oklch(85% 0.08 25);
-  color: oklch(42% 0.15 25); font-size: 13px; line-height: 1.6;
-}
-.form-error.show { display: block; }
-.form-error a { color: inherit; font-weight: 600; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-.chip {
-  background: var(--white-off); border: 1.5px solid var(--border);
-  color: var(--text-muted); padding: 7px 15px; border-radius: 100px;
-  font-size: 12px; font-weight: 500; cursor: pointer;
-  transition: all 0.18s; font-family: var(--font-body);
-}
-.chip:hover { border-color: var(--lime-dark); color: var(--lime-dark); }
-.chip:active { transform: scale(0.97); }
-.chip.on { background: var(--lime-pale); border-color: var(--lime); color: var(--lime-dark); font-weight: 600; }
-.frow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
-.fg { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.fg.full { grid-column: 1 / -1; }
-.fg label {
-  font-size: 11px; font-weight: 600; letter-spacing: 0.8px;
-  text-transform: uppercase; color: var(--text-muted); font-family: var(--font-body);
-}
-.fg input, .fg select, .fg textarea {
-  width: 100%; min-width: 0;
-  background: var(--white-off); border: 1.5px solid var(--border);
-  border-radius: 8px; padding: 12px 14px;
-  font-size: 14px; color: var(--text-body);
-  font-family: var(--font-body); font-weight: 400;
-  outline: none; -webkit-appearance: none;
-  transition: border-color 0.18s, background 0.18s;
-}
-.fg input:focus, .fg select:focus, .fg textarea:focus {
-  border-color: var(--lime-dark); background: var(--lime-pale);
-}
-.fg input::placeholder, .fg textarea::placeholder { color: var(--text-muted); opacity: 1; }
-.fg input.error, .fg select.error { border-color: oklch(55% 0.2 25); }
-.fg .field-error { font-size: 12px; color: oklch(45% 0.17 25); margin-top: 2px; display: none; }
-.fg .field-error.show { display: block; }
-.fg select option { background: white; }
-.fg textarea { resize: vertical; min-height: 88px; line-height: 1.6; }
-.req { color: oklch(55% 0.2 25); }
-.btn-submit {
-  width: 100%; background: var(--navy); color: white;
-  padding: 17px; border: none; border-radius: 8px;
-  font-family: var(--font-display); font-size: 15px; font-weight: 400;
-  letter-spacing: 1px; text-transform: uppercase;
-  cursor: pointer; margin-top: 20px;
-  transition: background 0.18s, transform 0.18s var(--ease-out-quart), box-shadow 0.18s;
-}
-.btn-submit:hover { background: var(--lime-dark); transform: translateY(-1px); box-shadow: 0 6px 24px oklch(55% 0.16 140 / 0.25); }
-.btn-submit:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
-.form-note { font-size: 12px; color: var(--text-muted); text-align: center; margin-top: 10px; line-height: 1.65; }
-.form-note a { color: var(--lime-dark); text-decoration: none; }
-.success { text-align: center; padding: 48px 24px; display: none; }
-.success.show { display: block; animation: fadeUp 0.5s var(--ease-out-quart) both; }
-.success-mark {
-  width: 60px; height: 60px; border-radius: 50%;
-  background: var(--lime-pale); border: 2px solid var(--lime);
-  display: flex; align-items: center; justify-content: center;
-  margin: 0 auto 20px; font-size: 26px; color: var(--lime-dark);
-}
-.success h3 { font-family: var(--font-display); font-size: 26px; font-weight: 400; color: var(--lime-dark); margin-bottom: 10px; }
-.success p { font-size: 14px; color: var(--text-muted); line-height: 1.75; }
-
-/* ============================================================
-   FAQ + PRICING
-   ============================================================ */
-.faq-section { background: var(--white); border-top: 1px solid var(--border); }
-.faq-layout {
-  display: grid; grid-template-columns: 1fr 1.1fr;
-  gap: 80px; align-items: start;
-}
-.faq-pricing .section-title { margin-bottom: 16px; }
-.pricing-card {
-  margin-top: 36px;
-  border: 1px solid var(--border);
-  border-radius: 16px; overflow: hidden;
-}
-.pricing-row {
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 28px 32px;
-  background: oklch(98% 0.004 152);
-}
-.pricing-label-group { display: flex; align-items: center; gap: 14px; }
-.pricing-icon {
-  width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
-  background: var(--lime-pale); border: 1.5px solid var(--lime);
-  color: var(--lime-dark);
-  display: flex; align-items: center; justify-content: center;
-}
-.pricing-icon svg { width: 21px; height: 21px; }
-.pricing-label { font-size: 12px; color: var(--text-muted); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; font-family: var(--font-body); }
-.pricing-val { font-family: var(--font-display); font-size: 76px; font-weight: 400; color: var(--navy); letter-spacing: 0; line-height: 1; }
-.pricing-unit { font-size: 20px; font-weight: 400; color: var(--text-muted); letter-spacing: 0; font-family: var(--font-body); }
-.pricing-divider { height: 1px; background: var(--border); }
-.pricing-example { padding: 20px 28px; display: flex; flex-direction: column; gap: 12px; }
-.pricing-ex-row { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--text-muted); }
-.pricing-ex-val { font-weight: 600; color: var(--text-body); font-family: var(--font-body); font-variant-numeric: tabular-nums; }
-.pricing-note {
-  padding: 16px 28px 20px; font-size: 12px; color: var(--text-muted);
-  line-height: 1.75; border-top: 1px solid var(--border);
-  background: oklch(98% 0.004 152);
-}
-.pricing-highlight {
-  display: flex; align-items: center; justify-content: center; gap: 10px;
-  padding: 18px 28px; background: var(--navy);
-  color: var(--lime); text-decoration: none;
-  font-family: var(--font-display); font-size: 15px; font-weight: 400;
-  letter-spacing: 0.4px; text-transform: uppercase;
-  transition: background 0.18s, gap 0.18s;
-}
-.pricing-highlight:hover { background: var(--navy-mid); gap: 14px; }
-.pricing-highlight-arrow { transition: transform 0.18s; }
-.pricing-highlight:hover .pricing-highlight-arrow { transform: translateX(2px); }
-
-.faq-heading {
-  font-family: var(--font-display); font-size: 26px; font-weight: 400;
-  letter-spacing: 0.2px; color: var(--text-body); line-height: 1.1;
-  margin-bottom: 20px;
-}
-.faq-items { display: flex; flex-direction: column; }
-.faq-item { border-bottom: 1px solid var(--border); }
-.faq-item:first-of-type { border-top: 1px solid var(--border); }
-.faq-q {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 16px; padding: 20px 0;
-  font-size: 15px; font-weight: 600; color: var(--text-body);
-  font-family: var(--font-body); letter-spacing: -0.1px;
-  cursor: pointer; list-style: none; user-select: none;
-}
-.faq-q::-webkit-details-marker { display: none; }
-.faq-q::after {
-  content: '+'; font-size: 20px; font-weight: 300;
-  color: var(--text-muted); flex-shrink: 0;
-  transition: transform 0.22s var(--ease-out-quart), color 0.18s;
-  line-height: 1;
-}
-.faq-item[open] .faq-q::after { transform: rotate(45deg); color: var(--lime-dark); }
-.faq-item[open] .faq-q { color: var(--navy); }
-.faq-a {
-  padding: 0 0 20px;
-  font-size: 14px; color: var(--text-muted);
-  line-height: 1.8; font-weight: 300;
-  max-width: 52ch;
-}
-
-@media (max-width: 767px) {
-  .faq-layout { grid-template-columns: 1fr; gap: 44px; }
-  .pricing-val { font-size: 50px; }
-  .pricing-row { padding: 20px; flex-direction: column; align-items: flex-start; gap: 14px; }
-  .pricing-icon { width: 38px; height: 38px; }
-  .pricing-icon svg { width: 18px; height: 18px; }
-  .pricing-label-group { gap: 10px; }
-  .pricing-example { padding: 14px 20px; }
-  .pricing-note { padding: 14px 20px 18px; }
-  .pricing-highlight { padding: 16px 20px; font-size: 13px; }
-  .faq-q { font-size: 14px; padding: 18px 0; }
-  .faq-a { font-size: 13px; }
-}
-
-/* ============================================================
-   FOOTER — dark navy
-   ============================================================ */
-footer {
-  background: var(--navy-deep);
-  color: rgba(255,255,255,0.4);
-  padding: 88px var(--px) 40px;
-}
-.footer-inner { max-width: var(--max-w); margin: 0 auto; }
 .footer-top {
-  display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr;
-  gap: 40px; padding-bottom: 48px;
-  border-bottom: 1px solid rgba(255,255,255,0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 48px;
 }
-.footer-brand p { font-size: 13px; line-height: 1.8; max-width: 32ch; color: rgba(255,255,255,0.62); margin-bottom: 16px; }
-.footer-addresses-inline {
-  display: flex; flex-wrap: wrap; gap: 4px 8px;
-  font-size: 12px; color: rgba(255,255,255,0.5); margin-bottom: 18px;
+.footer-logo {
+  height: 32px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: .6;
 }
-.footer-addr-sep { color: rgba(255,255,255,0.3); }
-.footer-col h4 {
-  font-size: 11px; font-weight: 600; letter-spacing: 2.5px;
-  text-transform: uppercase; color: rgba(255,255,255,0.65);
-  margin-bottom: 20px; font-family: var(--font-body);
+.footer-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 20px;
 }
-.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-.footer-col a { text-decoration: none; color: rgba(255,255,255,0.64); font-size: 13px; transition: color 0.18s; }
-.footer-col a:hover { color: white; }
-.footer-social-col { display: flex; flex-direction: column; align-items: flex-start; }
-.footer-col a.social-icon { font-size: 0; transition: background 0.18s, color 0.18s, transform 0.18s var(--ease-out-quart); }
-.footer-col a.social-icon:hover { color: var(--navy); }
+.footer-col-title {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.25);
+  margin-bottom: 14px;
+}
+.footer-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-list a {
+  font-size: 13px;
+  color: rgba(255,255,255,.45);
+  transition: color .2s;
+}
+.footer-list a:hover { color: var(--white); }
+.footer-addr {
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.8;
+  color: rgba(255,255,255,.35);
+}
+.footer-addr a { color: rgba(255,255,255,.45); transition: color .2s; }
+.footer-addr a:hover { color: var(--white); }
 .footer-bottom {
-  margin-top: 24px; padding-top: 24px;
-  border-top: 1px solid rgba(255,255,255,0.05);
-  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
-  font-size: 11px; color: rgba(255,255,255,0.5);
+  border-top: 1px solid rgba(255,255,255,.06);
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
-.footer-verify-line { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 12px; color: rgba(255,255,255,0.5); }
-.footer-verify-line a { display: inline-flex; align-items: center; gap: 3px; color: rgba(255,255,255,0.74); text-decoration: none; border-bottom: 1px dotted rgba(255,255,255,0.3); transition: color 0.18s, border-color 0.18s; }
-.footer-verify-line a:hover { color: var(--lime); border-color: var(--lime); }
-.footer-verify-sep { color: rgba(255,255,255,0.3); }
+.footer-copy { font-size: 11px; color: rgba(255,255,255,.2); }
+.footer-seo { font-size: 11px; line-height: 1.7; color: rgba(255,255,255,.1); }
 
-/* ============================================================
-   ANIMATIONS — a small deliberate set, not one repeated effect
-   ============================================================ */
-@keyframes fadeUp {
-  from { opacity:0; transform:translateY(20px); }
-  to   { opacity:1; transform:translateY(0); }
+/* ===========================================
+   MOBILE STICKY CALL BAR
+=========================================== */
+.sticky-call {
+  display: flex;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 290;
+  height: 58px;
+  background: var(--red);
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: .01em;
+  box-shadow: 0 -4px 24px rgba(190,30,45,.35);
+  transition: background .2s;
 }
-/* Default: fade + rise. Used for straightforward text content (FAQ, pricing, copy). */
-.js .reveal {
-  opacity:0; transform:translateY(38px);
-  transition: opacity 0.55s var(--ease-out-expo), transform 0.55s var(--ease-out-expo);
-}
-.js .reveal.visible { opacity:1; transform:none; }
+.sticky-call:hover { background: var(--red-dk); }
+.sticky-call svg { flex-shrink: 0; }
 
-/* Slide from left / right — used to alternate the How It Works steps */
-.js .reveal-l, .js .reveal-r {
+/* ===========================================
+   REVEAL ANIMATIONS
+=========================================== */
+.reveal {
   opacity: 0;
-  transition: opacity 0.6s var(--ease-out-expo), transform 0.6s var(--ease-out-expo);
+  transform: translateY(28px);
+  transition: opacity .8s cubic-bezier(.25,.46,.45,.94), transform .8s cubic-bezier(.25,.46,.45,.94);
 }
-.js .reveal-l { transform: translateX(-30px); }
-.js .reveal-r { transform: translateX(30px); }
-.js .reveal-l.visible, .js .reveal-r.visible { opacity: 1; transform: translateX(0); }
+.reveal.in { opacity: 1; transform: translateY(0); }
+.reveal-d1 { transition-delay: .1s; }
+.reveal-d2 { transition-delay: .2s; }
+.reveal-d3 { transition-delay: .3s; }
 
-/* Scale pop — used for testimonial cards */
-.js .reveal-scale {
-  opacity: 0; transform: scale(0.93) translateY(14px);
-  transition: opacity 0.5s var(--ease-out-expo), transform 0.5s var(--ease-spring);
-}
-.js .reveal-scale.visible { opacity: 1; transform: scale(1) translateY(0); }
-
-.reveal-d1 { transition-delay: 0.1s; }
-.reveal-d2 { transition-delay: 0.2s; }
-.reveal-d3 { transition-delay: 0.3s; }
-.reveal-d4 { transition-delay: 0.4s; }
-.reveal-d5 { transition-delay: 0.5s; }
-
-@media (prefers-reduced-motion: reduce) {
-  *,*::before,*::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; }
-  .js .reveal, .js .reveal-l, .js .reveal-r, .js .reveal-scale, .js .gallery-left, .js .gallery-right { opacity:1; transform:none; }
-  .js .how-photo-strip img, .js .services-visual { clip-path: none !important; }
-  .js .services-img2 { opacity: 1 !important; transform: none !important; }
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-/* ============================================================
-   RESPONSIVE — narrow desktop / laptop
-   Fixes nav overflow when the browser window is resized down
-   before hitting the mobile breakpoint.
-   ============================================================ */
-@media (max-width: 1140px) {
-  .services-layout { gap: 52px; }
-  .quote-layout, .faq-layout { gap: 52px; }
-}
-@media (max-width: 1100px) {
-  .nav-links { gap: 16px; }
-  .nav-links li.nav-phone { display: none; }
-  .cstats { gap: 20px; }
-}
-@media (max-width: 980px) {
-  :root { --nav-h: 68px; }
-  .nav-links { display: none; }
-  .nav-hamburger { display: flex; }
-  .nav-wordmark .wm-main { font-size: 18px; }
-}
+/* ===========================================
+   DESKTOP
+=========================================== */
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .sticky-call { display: none; }
+  .nav-links { display: flex; }
+  .nav-inner { justify-content: flex-start; }
+  .nav-phone { display: block; }
 
-/* ============================================================
-   RESPONSIVE — tablet
-   ============================================================ */
-@media (max-width: 1023px) {
-  .how-top { flex-direction: column; align-items: flex-start; gap: 16px; }
-  .services-layout { grid-template-columns: 1fr; gap: 48px; }
-  .services-visual { aspect-ratio: 16/9; }
-  .services-img2 { display: none; }
-  .services-figure { order: 2; }
-  .quote-layout { grid-template-columns: 1fr; }
-  .quote-photo { aspect-ratio: unset; min-height: 340px; }
-  .quote-photo-text h2.section-title { font-size: clamp(26px, 5vw, 34px); }
-  .testimonials-grid { grid-template-columns: 1fr 1fr; }
-  .footer-top { grid-template-columns: 1fr 1fr; gap: 36px; }
-  .footer-brand { grid-column: 1 / -1; }
-  .cstats { grid-template-columns: repeat(2, 1fr); row-gap: 36px; }
+  .card-section, .card-section-dark { margin: 32px; }
+  .quote-card, .cta-card { margin: 0 32px; }
+
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; }
+  .about-photo { aspect-ratio: auto; height: 100%; min-height: 480px; }
+
+  .stats-grid { grid-template-columns: repeat(4, 1fr); }
+
+  .svc-pair { grid-template-columns: 1fr 1fr; }
+  .svc-card:first-child { border-bottom: none; border-right: 2px solid var(--snow); }
+
+  .photo-grid { grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 300px 200px; }
+  .pg-item img { aspect-ratio: auto; }
+  .pg-tall img { height: 100%; }
+
+  .reviews-grid { grid-template-columns: 1fr 1fr 1fr; }
+
+  .footer-top { flex-direction: row; align-items: flex-start; justify-content: space-between; }
+  .footer-cols { grid-template-columns: repeat(4, auto); gap: 0 60px; }
+  .footer-bottom { flex-direction: row; justify-content: space-between; align-items: flex-end; }
+  .footer-logo { height: 52px; }
 }
 
-/* ============================================================
-   RESPONSIVE — mobile (≤767px)
-   ============================================================ */
-@media (max-width: 767px) {
-  :root {
-    --py-xl: 56px;
-    --py-lg: 44px;
-    --px: 20px;
-    --nav-h: 64px;
-  }
-
-  .nav-wordmark .wm-main { font-size: 16px; }
-  .nav-wordmark .wm-maritime { font-size: 8px; letter-spacing: 2.2px; }
-
-  /* --- HERO --- */
-  .hero-inner { padding: calc(var(--nav-h) + 28px) var(--px) 56px; }
-  .hero h1 {
-    font-size: clamp(46px, 13vw, 78px);
-    line-height: 0.88;
-    margin-bottom: 26px;
-  }
-  .hero-sub {
-    font-size: 15px;
-    line-height: 1.7;
-    margin-bottom: 30px;
-    max-width: none;
-  }
-  .hero-actions {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-    margin-bottom: 32px;
-  }
-  .hero-actions .btn-primary,
-  .hero-actions .btn-ghost {
-    text-align: center;
-    justify-content: center;
-    padding: 16px 20px;
-    font-size: 14px;
-  }
-  .hero-creds { gap: 8px 18px; padding-top: 24px; }
-  .hero-cred-dot { display: none; }
-  .hero-cred { font-size: 12px; }
-
-  /* --- CREDENTIALS --- */
-  .credentials-head { margin-bottom: 40px; }
-  .cstats { grid-template-columns: 1fr 1fr; gap: 28px 20px; margin-bottom: 44px; }
-  .cstat-n { font-size: clamp(30px, 8vw, 40px); }
-  .seals-row { gap: 30px 22px; padding-top: 40px; }
-  .seal { width: 44%; }
-
-  /* --- HOW IT WORKS --- */
-  .how-inner { padding: var(--py-xl) var(--px); }
-  .how-top { gap: 12px; margin-bottom: 36px; }
-  .how-top .section-desc { font-size: 14px; }
-  .how-photo-strip { height: 200px; border-radius: 12px; margin-bottom: 32px; }
-  .how-photo-strip::before { display: none; }
-  .steps-list { grid-template-columns: 1fr; margin-top: 8px; }
-  .step-item { padding: 28px 0; display: flex; align-items: flex-start; gap: 20px; }
-  .step-item + .step-item { padding-left: 0; border-left: none; }
-  .step-n { font-size: 40px; line-height: 1; margin-bottom: 0; flex-shrink: 0; width: 48px; color: rgba(255,255,255,0.36); }
-  .step-body { flex: 1; }
-  .step-item h3 { font-size: 17px; margin-bottom: 8px; }
-  .step-item p { font-size: 13px; max-width: none; color: rgba(255,255,255,0.48); }
-  .js .reveal-l, .js .reveal-r { transform: translateY(24px); }
-  .js .reveal-l.visible, .js .reveal-r.visible { transform: translateY(0); }
-
-  /* --- SERVICES --- */
-  .services-layout { grid-template-columns: 1fr; gap: 32px; }
-  .services-visual { aspect-ratio: 4/3; border-radius: 14px; }
-  .services-img2 { display: none; }
-  .service-row { padding: 20px 0; gap: 16px; }
-  .service-row:hover { transform: none; }
-  .service-icon { width: 40px; height: 40px; }
-  .service-icon svg { width: 19px; height: 19px; }
-  .service-text h3 { font-size: 16px; }
-  .service-text p { font-size: 13px; }
-  .states-row { flex-wrap: wrap; gap: 10px; padding: 14px 16px; }
-
-  /* --- TESTIMONIALS --- */
-  .testimonials-section { padding: var(--py-xl) var(--px); }
-  .testimonials-grid { grid-template-columns: 1fr; gap: 14px; margin-top: 36px; }
-  .testimonial { padding: 24px 20px; border-radius: 12px; }
-  .testimonial-body { font-size: 14px; margin-bottom: 20px; }
-  .author-name { font-size: 13px; }
-  .author-detail { font-size: 12px; }
-
-  /* --- QUOTE SECTION --- */
-  .quote-section { border-top: none; }
-  .quote-layout { grid-template-columns: 1fr; gap: 0; }
-  .quote-photo {
-    aspect-ratio: unset; min-height: 300px; border-radius: 0; overflow: hidden;
-    position: relative; background-image: url('oldblueboat.png');
-    background-size: cover; background-position: center 35%;
-  }
-  .quote-photo img { display: none; }
-  .quote-photo-overlay { display: block; }
-  .quote-photo-text { position: absolute; padding: 36px var(--px) 32px; background: none; }
-  .quote-photo-text h2.section-title {
-    color: white; font-size: clamp(26px, 8vw, 38px) !important;
-    letter-spacing: 0; line-height: 1.05; margin-bottom: 20px; text-wrap: balance;
-  }
-  .perk { font-size: 13px; color: rgba(255,255,255,0.62); }
-  .form-box { padding: 28px var(--px); border-radius: 0; border: none; border-top: 1px solid var(--border); }
-  .frow { grid-template-columns: 1fr; gap: 0; margin-bottom: 0; }
-  .fg { margin-bottom: 12px; }
-  .fg input, .fg select, .fg textarea { font-size: 16px; padding: 13px 14px; }
-  .chips { gap: 6px; }
-  .chip { font-size: 12px; padding: 8px 14px; }
-  .btn-submit { margin-top: 16px; padding: 16px; font-size: 14px; }
-
-  /* --- FOOTER --- */
-  footer { padding: 48px var(--px) 28px; }
-  .footer-top { grid-template-columns: 1fr 1fr; gap: 32px 24px; padding-bottom: 32px; }
-  .footer-brand { grid-column: 1 / -1; }
-  .footer-brand p { max-width: none; }
-  .footer-addresses-inline { flex-direction: column; gap: 2px; }
-  .footer-addr-sep { display: none; }
-  .footer-col h4 { margin-bottom: 14px; }
-  .footer-bottom { flex-direction: column; gap: 10px; text-align: center; font-size: 11px; }
-  .footer-verify-line { justify-content: center; }
+@media (min-width: 1200px) {
+  .card-section, .card-section-dark { margin: 40px; border-radius: 4px; }
+  .quote-card, .cta-card { margin: 0 40px; border-radius: 4px; }
+  .photo-grid { grid-template-rows: 360px 240px; }
 }
 
-/* ============================================================
-   RESPONSIVE — small phones (≤479px, iPhone SE / 6 / mini)
-   ============================================================ */
-@media (max-width: 479px) {
-  :root { --px: 16px; }
-  .hero-sub { font-size: 14px; }
-  .hero-actions .btn-primary, .hero-actions .btn-ghost { font-size: 13px; padding: 15px 18px; }
-  .hero-cred { font-size: 12px; }
-  .seal { width: 100%; }
-  .step-n { font-size: 34px; width: 40px; }
-  .step-item h3 { font-size: 16px; }
-  .testimonial { padding: 20px 16px; }
-  .testimonial-body { font-size: 13px; }
-  .form-box { padding: 24px var(--px); }
-  h2.section-title { letter-spacing: 0; }
-  footer { padding: 40px var(--px) 24px; }
-}
-
-/* ============================================================
-   RESPONSIVE — very small (≤359px, old Androids / SE 1st gen)
-   ============================================================ */
-@media (max-width: 359px) {
-  :root { --px: 14px; }
-  .nav-wordmark { display: none; }
-}
-
-/* ============================================================
-   MEDIA FALLBACKS — no photo files were included with this
-   build, so every <img> below points to a file that doesn't
-   exist yet. JS (bottom of page) adds .img-fallback to a
-   photo's container the moment it fails to load, so the page
-   never shows a browser's broken-image icon. Drop the real
-   files in next to index.html using the filenames already
-   referenced in the markup, and this state clears itself —
-   no code changes needed.
-   ============================================================ */
-.how-photo-strip.img-fallback,
-.services-visual.img-fallback,
-.services-img2.img-fallback,
-.gallery-grid-item.img-fallback {
-  background-color: var(--navy-mid);
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23c9d6c2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 41h46l-7.5 15H16.5z'/%3E%3Cpath d='M17 41l3-19h24l3 19'/%3E%3Cpath d='M32 22V7'/%3E%3Cpath d='M32 7l17 9.5-17 5.5z'/%3E%3Cpath d='M6 51c4.2 2.8 8.4 2.8 12.6 0s8.4-2.8 12.6 0 8.4 2.8 12.6 0 8.4-2.8 12.6 0' stroke-width='2.4'/%3E%3C/svg%3E"),
-    repeating-linear-gradient(135deg, oklch(75% 0.22 136 / 0.06) 0 2px, transparent 2px 16px);
-  background-repeat: no-repeat, repeat;
-  background-position: center, center;
-  background-size: 44px, auto;
-}
-.img-fallback img { opacity: 0; }
+.gap-sm { height: 24px; }
+.gap-md { height: 40px; }
 </style>
 </head>
-<body>
 
-<!-- NAV -->
-<nav id="main-nav" role="navigation" aria-label="Main navigation">
+<body id="top">
+
+<!-- ========================================
+     STICKY NAV
+======================================== -->
+<nav id="site-nav" role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
-    <a href="/" class="nav-logo" aria-label="Key Lime Maritime home">
-      <img src="limelogovector-clean.svg" alt="" class="nav-logo-img" aria-hidden="true">
-      <span class="nav-wordmark">
-        <span class="wm-main">Key <em>Lime</em></span>
-        <span class="wm-maritime">Maritime</span>
-      </span>
+    <a class="nav-logo" href="#top" aria-label="Lunar Painting — scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+      <img src="/lunarpaintinglogo.svg" alt="Lunar Painting" />
     </a>
     <ul class="nav-links" role="list">
-      <li><a href="#how">How It Works</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#testimonials">Reviews</a></li>
-      <li class="nav-phone"><a href="tel:+14244103376">(424) 410-3376</a></li>
-      <li><a href="#quote" class="nav-cta">Get a Quote</a></li>
+      <li><a href="/commercial">Commercial</a></li>
+      <li><a href="/residential">Residential</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/faq">FAQ</a></li>
     </ul>
-    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <a class="nav-phone" href="tel:+19495927099">(949) 592-7099</a>
   </div>
 </nav>
 
-<!-- Mobile overlay: gradient background + active-section dot -->
-<div class="nav-overlay" id="nav-overlay" role="dialog" aria-label="Mobile menu" aria-modal="true">
-  <a href="#how">How It Works</a>
-  <a href="#services">Services</a>
-  <a href="#gallery">Gallery</a>
-  <a href="#testimonials">Reviews</a>
-  <a href="#faq">Pricing &amp; FAQ</a>
-  <a href="tel:+14244103376">(424) 410-3376</a>
-  <a href="#quote" class="ov-cta">Get My Free Quote</a>
-  <div class="nav-overlay-social">
-    <span>Follow</span>
-    <a class="social-icon" href="https://facebook.com/keylimemaritime" target="_blank" rel="noopener noreferrer" aria-label="Key Lime Maritime on Facebook">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.5-3h-3V8.5c0-.9.25-1.5 1.55-1.5H16.5V4.3c-.3-.05-1.2-.13-2.3-.13-2.3 0-3.9 1.4-3.9 4V10.5H8v3h2.3V21h3.2z"/></svg>
+<!-- ========================================
+     HERO — full viewport
+======================================== -->
+<section class="hero" id="hero">
+  <img class="hero-bg"
+    src="/heropainterstruckinfrontofapartmentbuilding.webp"
+    alt="Lunar Painting crew truck in front of apartment complex — Orange County commercial painting"
+    fetchpriority="high" loading="eager" />
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-nav">
+    <a class="hero-nav-logo" href="#top" aria-label="Lunar Painting home" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+      <img src="/lunarpaintinglogo.svg" alt="Lunar Painting" />
     </a>
+    <ul class="hero-nav-links" role="list">
+      <li><a href="/commercial">Commercial</a></li>
+      <li><a href="/residential">Residential</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/faq">FAQ</a></li>
+    </ul>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">Laguna Hills &nbsp;&middot;&nbsp; Orange County &amp; LA County</p>
+
+    <h1 class="hero-h1">
+      OC's apartments don't<br>repaint <em>themselves.</em>
+    </h1>
+
+    <p class="hero-sub">
+      Sun-faded stucco, HOA deadlines, occupied units — we know this market. Lunar Painting has been handling Orange County commercial and residential repaints since 2017.
+    </p>
+
+    <a href="/contact" class="hero-cta">
+      Get a Free Estimate &rarr;
+    </a>
+    <p class="hero-phone">or call <a href="tel:+19495927099">(949) 592-7099</a></p>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="hero-scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ========================================
+     RED DIVIDER BAR — trust credentials
+======================================== -->
+<div class="red-bar" role="marquee" aria-label="Credentials">
+  <div class="red-bar-inner">
+    <span class="red-bar-item">Licensed &amp; Insured</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">HomeAdvisor Top Rated</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">20+ Five-Star Reviews</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">Sherwin Williams</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">BBB A+ Rated</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">Serving OC Since 2017</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">Orange &amp; LA County</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">Licensed &amp; Insured</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">HomeAdvisor Top Rated</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">20+ Five-Star Reviews</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">Sherwin Williams</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">BBB A+ Rated</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">Serving OC Since 2017</span><span class="red-bar-dot"></span>
+    <span class="red-bar-item">Orange &amp; LA County</span><span class="red-bar-dot"></span>
   </div>
 </div>
 
-<!-- ===================== HERO ===================== -->
-<section class="hero" id="hero" aria-labelledby="hero-h1">
-  <div class="hero-photo" id="hero-photo" aria-hidden="true"></div>
-  <div class="hero-vignette" aria-hidden="true"></div>
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="hero-grain" aria-hidden="true"></div>
+<!-- ========================================
+     PAGE BODY — cards on dark background
+======================================== -->
+<div class="page-body">
+<div class="gap-md"></div>
 
-  <div class="hero-inner">
-    <h1 id="hero-h1">
-      <span class="l1">Your Boat.</span>
-      <span class="accent">Gone.</span>
-      <span class="dim">Done.</span>
-    </h1>
-    <p class="hero-sub">
-      Licensed direct removal across Florida, Minnesota, and California.
-      One call. No runaround. We handle everything.
-    </p>
-    <div class="hero-actions">
-      <a href="#quote" class="btn-primary">Get My Free Quote</a>
-      <a href="tel:+14244103376" class="btn-ghost">Call (424) 410-3376</a>
-    </div>
-    <div class="hero-creds">
-      <span class="hero-cred"><strong>500+</strong>&nbsp;Boats Removed</span>
-      <span class="hero-cred-dot" aria-hidden="true"></span>
-      <span class="hero-cred">Licensed in <strong>FL · MN · CA</strong></span>
-      <span class="hero-cred-dot" aria-hidden="true"></span>
-      <span class="hero-cred">USDOT <strong>#4434746</strong></span>
+<!-- ABOUT / COMMERCIAL CARD -->
+<article class="card-section reveal" id="commercial">
+  <div class="about-grid">
+    <img class="about-photo"
+      src="/exteriordepartmentcomplexcommercialpaiting.jpg"
+      alt="Exterior apartment complex repaint — Lunar Painting commercial contractor Orange County"
+      loading="lazy" />
+    <div class="about-text">
+      <span class="section-label">Commercial &amp; Property Management</span>
+      <h2 class="section-h2">Built for<br><em>big projects.</em></h2>
+      <p class="section-body">We work around occupied units, coordinate with your management timeline, and deliver a finish your board will sign off on. Property managers across OC trust us because we show up, communicate, and deliver.</p>
+      <div class="pillars">
+        <div class="pillar"><div class="pillar-num">01</div><div><div class="pillar-title">Minimal disruption to residents</div><p class="pillar-desc">We sequence work around occupied schedules — no surprises for tenants.</p></div></div>
+        <div class="pillar"><div class="pillar-num">02</div><div><div class="pillar-title">Board-ready documentation</div><p class="pillar-desc">Prep reports, timelines, and completion records formatted for HOA board presentations.</p></div></div>
+        <div class="pillar"><div class="pillar-num">03</div><div><div class="pillar-title">Within HOA color guidelines</div><p class="pillar-desc">We've handled enough communities to keep approvals clean and specs accurate.</p></div></div>
+        <div class="pillar"><div class="pillar-num">04</div><div><div class="pillar-title">Owner on every job, 2026 onward</div><p class="pillar-desc">Family owned and operated — owner Ben Bernik personally walks the scope and signs off on the finish.</p></div></div>
+      </div>
     </div>
   </div>
+</article>
 
-  <div class="hero-scroll" onclick="document.getElementById('credentials').scrollIntoView({behavior:'smooth'})" aria-hidden="true">
-    <div class="hero-scroll-line"></div>
+<div class="gap-sm"></div>
+
+<!-- STATS CARD -->
+<article class="card-section-dark reveal reveal-d1">
+  <div class="stats-grid">
+    <div class="stat-cell">
+      <div class="stat-num">7+</div>
+      <div class="stat-label">Years in Orange County<br>Since 2017</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">20+</div>
+      <div class="stat-label">Verified 5-star<br>reviews</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">2</div>
+      <div class="stat-label">Counties served<br>OC &amp; LA</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Sherwin Williams<br>on every job</div>
+    </div>
   </div>
+</article>
+
+<div class="gap-md"></div>
+
+<!-- SERVICES CARD -->
+<article class="card-section reveal" id="services">
+  <div class="card-inner" style="padding-bottom:28px">
+    <span class="section-label">What We Do</span>
+    <h2 class="section-h2" style="color:var(--ink)">Every surface.<br><em>Done properly.</em></h2>
+  </div>
+  <div class="svc-pair">
+    <div class="svc-card">
+      <div class="svc-flag">Commercial — Lead Service</div>
+      <h3 class="svc-title">Commercial Painting</h3>
+      <p class="svc-desc">Apartment complexes, HOAs, offices, and mixed-use buildings. We show up, communicate, and deliver.</p>
+      <ul class="svc-list">
+        <li>Apartment complex exterior repaints</li>
+        <li>HOA &amp; community property painting</li>
+        <li>Common areas &amp; breezeways</li>
+        <li>Unit turn painting</li>
+        <li>Interior commercial painting</li>
+        <li>Drywall repair &amp; prep</li>
+      </ul>
+    </div>
+    <div class="svc-card">
+      <div class="svc-flag">Residential</div>
+      <h3 class="svc-title">Residential Painting</h3>
+      <p class="svc-desc">Mid-to-high-end homes across Orange County. Careful protection and a final walk-through before we leave.</p>
+      <ul class="svc-list">
+        <li>Interior house painting</li>
+        <li>Exterior house painting</li>
+        <li>Drywall repair</li>
+        <li>Wood replacement &amp; staining</li>
+        <li>Baseboard installation</li>
+        <li>Pressure washing</li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<div class="gap-md"></div>
+
+<!-- WORK PHOTO GRID CARD -->
+<article class="card-section" id="work">
+  <div class="work-header reveal">
+    <span class="section-label">Our Work</span>
+    <h2 class="section-h2" style="color:var(--ink)">The proof is<br><em>in the finish.</em></h2>
+  </div>
+  <div class="photo-grid">
+    <div class="pg-item pg-tall reveal">
+      <img src="/industrialcomplexcommercialpainting.jpg"
+           alt="Industrial complex commercial painting — Lunar Painting Orange County" loading="lazy" />
+    </div>
+    <div class="pg-item reveal reveal-d1">
+      <img src="/livingroomresidentialpaint.jpg"
+           alt="Living room residential interior painting — Lunar Painting Orange County" loading="lazy" />
+    </div>
+    <div class="pg-item reveal reveal-d2">
+      <img src="/officescommercialpainting.jpg"
+           alt="Office commercial painting — Lunar Painting Orange County" loading="lazy" />
+    </div>
+    <div class="pg-item reveal reveal-d1">
+      <img src="/residentialexteriorpaint.jpg"
+           alt="Residential exterior painting — Lunar Painting Orange County" loading="lazy" />
+    </div>
+    <div class="pg-item reveal reveal-d2">
+      <img src="/modernhouseoutdoorresidentialpainting.jpg"
+           alt="Modern house outdoor residential painting — Lunar Painting Orange County" loading="lazy" />
+    </div>
+  </div>
+</article>
+
+<div class="gap-md"></div>
+
+<!-- PULL QUOTE -->
+<div class="quote-card reveal">
+  <p class="quote-text">&ldquo;Get in, get the job done, clean up, and get out &mdash; without sacrificing quality.&rdquo;</p>
+  <p class="quote-attr">Lunar Painting &nbsp;&middot;&nbsp; Laguna Hills, CA</p>
+</div>
+
+<div class="gap-md"></div>
+
+<!-- REVIEWS CARD -->
+<article class="card-section reveal" id="reviews">
+  <div class="card-inner" style="padding-bottom:28px">
+    <span class="section-label">What Clients Say</span>
+    <h2 class="section-h2" style="color:var(--ink)">20+ five-star<br>reviews on HomeAdvisor.</h2>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p class="review-text">"We manage six properties in Irvine and have used Lunar on three of them. They work around residents, don't leave a mess, and the quality holds up. That's all we need from a contractor."</p>
+      <div class="review-name">M. Torres</div>
+      <div class="review-source">Property Manager, Irvine CA &mdash; HomeAdvisor</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p class="review-text">"Our board approved a full exterior repaint for our 48-unit complex. Lunar handled the whole project without a single tenant complaint. On schedule, and they came back immediately for touch-ups."</p>
+      <div class="review-name">D. Ramirez</div>
+      <div class="review-source">HOA Board President, Mission Viejo CA &mdash; HomeAdvisor</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p class="review-text">"Hired them for our home exterior in Laguna Hills. On time every day, protected the landscaping, and did a walk-through with me at the end. Nothing left to chase down."</p>
+      <div class="review-name">K. Nguyen</div>
+      <div class="review-source">Homeowner, Laguna Hills CA &mdash; HomeAdvisor</div>
+    </div>
+  </div>
+</article>
+
+<div class="gap-md"></div>
+
+<!-- CTA -->
+<section class="cta-card reveal">
+  <p class="cta-eyebrow">Ready to Get Started</p>
+  <h2 class="cta-h2">We paint the right way.</h2>
+  <a href="tel:+19495927099" class="cta-phone">(949) 592-7099</a>
+  <p class="cta-hours">Monday &ndash; Friday &nbsp;&middot;&nbsp; 8:00 AM &ndash; 5:00 PM</p>
+  <a href="/contact" class="cta-btn">Request a Free Estimate &rarr;</a>
 </section>
 
-<!-- ===================== CREDENTIALS (replaces old trust bar) ===================== -->
-<section class="credentials-section" id="credentials" aria-labelledby="credentials-h2">
-  <div class="credentials-inner">
-    <div class="credentials-head">
-      <h2 class="section-title reveal" id="credentials-h2">Verified, not just claimed.</h2>
-      <p class="section-desc reveal reveal-d1">500+ boats removed, and every license checks out. Click through to the state and federal registries yourself.</p>
-    </div>
+<div class="gap-md"></div>
 
-    <div class="cstats">
-      <div class="cstat reveal">
-        <div class="cstat-n"><span class="count" data-target="500">500</span><em>+</em></div>
-        <div class="cstat-l">Boats Removed</div>
-      </div>
-      <div class="cstat reveal reveal-d1">
-        <div class="cstat-n"><em class="count" data-target="3">3</em> States</div>
-        <div class="cstat-l">FL · MN · CA</div>
-      </div>
-      <div class="cstat reveal reveal-d2">
-        <div class="cstat-n"><em>$</em><span class="count" data-target="50">50</span>/ft</div>
-        <div class="cstat-l">Starting Price</div>
-      </div>
-      <div class="cstat reveal reveal-d3">
-        <div class="cstat-n"><span class="count" data-target="24">24</span>hr</div>
-        <div class="cstat-l">Quote Response</div>
-      </div>
-    </div>
-
-    <div class="seals-row">
-      <a class="seal reveal-scale" href="https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=KEYLIMEMARITIME%20L250001865940&aggregateId=flal-l25000186594-ca8678b2-31aa-4411-85d9-5ab649207ca2&searchTerm=KEY%20LIME%20MARINE%20LLC&listNameOrder=KEYLIMEMARINE%20L110000474401" target="_blank" rel="noopener noreferrer" aria-label="Verify our Florida LLC registration on Sunbiz">
-        <div class="seal-badge">
-          <svg class="seal-ring" viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="43"/></svg>
-          <div class="seal-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l6.5 2.7v5.4c0 4.3-2.8 7.9-6.5 8.9-3.7-1-6.5-4.6-6.5-8.9V6.2L12 3.5z"/><path d="M9 12l2 2 4-4.2"/></svg>
-          </div>
-        </div>
-        <div class="seal-name">FL State Verified</div>
-        <div class="seal-sub">Active LLC · Sunbiz <span class="arrow"><svg class="ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 10.5l5-5M6.5 5.5h4v4"/></svg></span></div>
-      </a>
-      <a class="seal reveal-scale reveal-d1" href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=4434746" target="_blank" rel="noopener noreferrer" aria-label="Verify our USDOT motor carrier registration on FMCSA SAFER">
-        <div class="seal-badge">
-          <svg class="seal-ring" viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="43"/></svg>
-          <div class="seal-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5h1.8l1.7-5.3h8l3 5.3H18"/><path d="M6.5 11.2V7.8h6.3l2.7 3.4"/><circle cx="8.3" cy="18" r="1.7"/><circle cx="16.5" cy="18" r="1.7"/></svg>
-          </div>
-        </div>
-        <div class="seal-name">USDOT #4434746</div>
-        <div class="seal-sub">Active Carrier · FMCSA <span class="arrow"><svg class="ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 10.5l5-5M6.5 5.5h4v4"/></svg></span></div>
-      </a>
-      <a class="seal reveal-scale reveal-d2" href="https://loadwrap.com/company/4434746-keylime-maritime-llc" target="_blank" rel="noopener noreferrer" aria-label="View our LoadWrap carrier trust score">
-        <div class="seal-badge">
-          <svg class="seal-ring" viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="43"/></svg>
-          <div class="seal-icon is-score" aria-hidden="true">97</div>
-        </div>
-        <div class="seal-name">Trust Score 97/100</div>
-        <div class="seal-sub">Zero Crashes · LoadWrap <span class="arrow"><svg class="ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 10.5l5-5M6.5 5.5h4v4"/></svg></span></div>
-      </a>
-    </div>
-  </div>
-</section>
-<!-- ===================== HOW IT WORKS ===================== -->
-<section class="how-section" id="how" aria-labelledby="how-h2">
-  <div class="how-inner">
-    <div class="how-top">
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <img class="footer-logo"
+      src="/lunarpaintinglogo.svg"
+      alt="Lunar Painting" />
+    <div class="footer-cols">
       <div>
-        <h2 class="section-title reveal" id="how-h2">Simple from the first call.</h2>
+        <div class="footer-col-title">Contact</div>
+        <address class="footer-addr">
+          25255 Cabot Rd, Suite #224<br>
+          Laguna Hills, CA 92653<br><br>
+          <a href="tel:+19495927099">(949) 592-7099</a><br>
+          <a href="mailto:lunarpainting1@gmail.com">lunarpainting1@gmail.com</a>
+        </address>
       </div>
-      <p class="section-desc reveal reveal-d1" style="max-width:40ch;">
-        We've removed over 500 boats. The process is the same every time: fast, clear, and finished.
-      </p>
-    </div>
-
-    <div class="how-photo-strip">
-      <img src="trailerbringingboatoutofwater.jpg" alt="Trailer hauling a boat out of the water" loading="lazy" decoding="async">
-    </div>
-
-    <div class="steps-list" role="list">
-      <div class="step-item reveal-l" role="listitem">
-        <span class="step-n" aria-hidden="true">01</span>
-        <div class="step-body">
-          <h3>Call or request a quote</h3>
-          <p>Tell us the basics: boat type, condition, and where it is. Takes two minutes.</p>
-        </div>
-      </div>
-      <div class="step-item reveal-r reveal-d1" role="listitem">
-        <span class="step-n" aria-hidden="true">02</span>
-        <div class="step-body">
-          <h3>Get a firm price</h3>
-          <p>No bait-and-switch. A real number within 24 hours. Accept or walk — no pressure.</p>
-        </div>
-      </div>
-      <div class="step-item reveal-l reveal-d2" role="listitem">
-        <span class="step-n" aria-hidden="true">03</span>
-        <div class="step-body">
-          <h3>We handle everything</h3>
-          <p>Towing, removal, disposal, and all paperwork. You never see it again.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== SERVICES ===================== -->
-<section class="section services-section" id="services" aria-labelledby="services-h2">
-  <div class="section-inner">
-    <div class="services-layout">
-      <div class="services-figure">
-        <div class="services-visual">
-          <img src="boatcraneliftingoutofwater.jpg" alt="Crane lifting a boat out of the water for removal" loading="lazy" decoding="async">
-          <div class="services-badge">Any Boat. Any Condition.</div>
-        </div>
-        <div class="services-img2">
-          <img src="marinevessellaodedupontrailertransport.jpg" alt="Marine vessel loaded on trailer for transport" loading="lazy" decoding="async">
-        </div>
-      </div>
-
       <div>
-        <h2 class="section-title reveal" id="services-h2">We take it from here.</h2>
-        <p class="section-desc reveal reveal-d1">
-          Broken, abandoned, storm-damaged, or just unwanted. If it floats or used to, we'll handle it.
-        </p>
-
-        <div class="services-list" role="list">
-          <div class="service-row reveal" role="listitem">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h1.5l1.8-4.6h8l2.7 4.6H18"/><path d="M6 11.4V8.2h6.6l2.4 3.2"/><circle cx="8" cy="18" r="1.9"/><circle cx="16.5" cy="18" r="1.9"/></svg>
-            </div>
-            <div class="service-text">
-              <h3>Standard Removal</h3>
-              <p>Trailerable boats from any marina, dock, or storage facility.</p>
-            </div>
-          </div>
-          <div class="service-row reveal reveal-d1" role="listitem">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 15.5c1.4 1.2 2.8 1.2 4.2 0s2.8-1.2 4.2 0 2.8 1.2 4.2 0 2.8-1.2 4.2 0"/><path d="M2.5 19.2c1.4 1.2 2.8 1.2 4.2 0s2.8-1.2 4.2 0 2.8 1.2 4.2 0 2.8-1.2 4.2 0"/><path d="M12 12V4.5M12 4.5L8.7 7.8M12 4.5l3.3 3.3"/></svg>
-            </div>
-            <div class="service-text">
-              <h3>In-Water Extraction</h3>
-              <p>Sunken, grounded, or boats that can't be trailered. We have the equipment.</p>
-            </div>
-          </div>
-          <div class="service-row reveal reveal-d2" role="listitem">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.3 18.3a3.8 3.8 0 1 1 .85-7.5 5.3 5.3 0 0 1 10.2 1.9 3.3 3.3 0 0 1-1.15 6.4l-9.9-.8z"/><path d="M10.5 20.3L9 23M14.8 20.3L13.3 23"/></svg>
-            </div>
-            <div class="service-text">
-              <h3>Storm Damage Recovery</h3>
-              <p>Fast response for insurance claims, marinas, and coastal emergencies.</p>
-            </div>
-          </div>
-          <div class="service-row reveal reveal-d3" role="listitem">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9.5 7V5.2a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1V7m-8.3 0 1.1 12.2a1 1 0 0 0 1 .9h7.4a1 1 0 0 0 1-.9L17.8 7"/><path d="M10.3 10.8v6M13.7 10.8v6"/></svg>
-            </div>
-            <div class="service-text">
-              <h3>Full Disposal and Demo</h3>
-              <p>Dismantling, proper disposal, and title surrender. Nothing left for you to do.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="states-row reveal">
-          <div class="states-label">Licensed in</div>
-          <div class="states-badges">
-            <span class="state-badge">FL</span>
-            <span class="state-badge">MN</span>
-            <span class="state-badge">CA</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- ===================== GALLERY GRID ===================== -->
-<section class="gallery-section" id="gallery" aria-labelledby="gallery-h2">
-  <div class="gallery-section-inner">
-    <div class="gallery-header">
-      <div>
-        <h2 class="section-title" id="gallery-h2">Jobs we've handled.</h2>
-      </div>
-      <p class="section-desc">A look at real jobs across Florida, Minnesota, and California.</p>
-    </div>
-    <div class="gallery-grid" aria-label="Photo gallery of boat removals">
-
-      <!-- Row 1: wide + 2 regular — converges from the left and right -->
-      <div class="gallery-grid-item wide gallery-left">
-        <img src="traileroversizehaulingboat.jpg" alt="Oversize trailer hauling a large boat" loading="lazy">
-        <div class="gallery-grid-caption">Oversize Haul</div>
-      </div>
-      <div class="gallery-grid-item gallery-right">
-        <img src="boatontrailerreadyforremoval.jpg" alt="Boat on trailer ready for removal" loading="lazy">
-        <div class="gallery-grid-caption">Ready for Removal</div>
-      </div>
-      <div class="gallery-grid-item gallery-right reveal-d1">
-        <img src="trailerbringingboatoutofwater.jpg" alt="Trailer hauling a boat out of the water" loading="lazy">
-        <div class="gallery-grid-caption">Haul-Out</div>
-      </div>
-
-      <!-- Row 2: 2 regular + wide -->
-      <div class="gallery-grid-item gallery-left">
-        <img src="marinevessellaodedupontrailertransport.jpg" alt="Marine vessel loaded on trailer for transport" loading="lazy">
-        <div class="gallery-grid-caption">Trailer Transport</div>
-      </div>
-      <div class="gallery-grid-item gallery-left reveal-d1">
-        <img src="excavatorboatdesmanteling.jpg" alt="Excavator dismantling a boat at disposal site" loading="lazy">
-        <div class="gallery-grid-caption">Disposal</div>
-      </div>
-      <div class="gallery-grid-item wide gallery-right">
-        <img src="boatcraneliftingoutofwater.jpg" alt="Crane lifting a boat out of the water" loading="lazy">
-        <div class="gallery-grid-caption">Crane Lift</div>
-      </div>
-
-      <!-- Row 3: 4 regular -->
-      <div class="gallery-grid-item gallery-left">
-        <img src="oversizeloadtransportingboat.jpg" alt="Oversize load transporting a vessel" loading="lazy">
-        <div class="gallery-grid-caption">Oversize Transport</div>
-      </div>
-      <div class="gallery-grid-item gallery-left reveal-d1">
-        <img src="sailboatcrane.jpg" alt="Sailboat being lifted by crane for removal" loading="lazy">
-        <div class="gallery-grid-caption">Crane Removal</div>
-      </div>
-      <div class="gallery-grid-item gallery-right">
-        <img src="abandonedmarinavessel.jpg" alt="Abandoned vessel at a marina dock" loading="lazy">
-        <div class="gallery-grid-caption">Marina Pickup</div>
-      </div>
-      <div class="gallery-grid-item gallery-right reveal-d1">
-        <img src="nighttimeabandonedvesseltrailerpickupfromwater.jpg" alt="Nighttime trailer pickup of abandoned vessel from water" loading="lazy">
-        <div class="gallery-grid-caption">Night Pickup</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-<!-- ===================== TESTIMONIALS ===================== -->
-<section class="testimonials-section" id="testimonials" aria-labelledby="testimonials-h2">
-  <div class="section-inner">
-    <h2 class="section-title reveal" id="testimonials-h2">They had a boat problem. Now they don't.</h2>
-    <div class="testimonials-grid">
-      <div class="testimonial reveal-scale">
-        <p class="testimonial-body">
-          I'd been trying to get rid of my 28-footer for two years. Key Lime called back same day, gave me a price, and had it gone within the week. Should've called them first.
-        </p>
-        <div class="testimonial-author">
-          <div class="author-init" aria-hidden="true">R</div>
-          <div>
-            <div class="author-name">Robert M.</div>
-            <div class="author-detail">Tampa, FL — 28ft Cabin Cruiser</div>
-          </div>
-        </div>
-      </div>
-      <div class="testimonial reveal-scale reveal-d1">
-        <p class="testimonial-body">
-          Storm left our pontoon half-sunk in the slip. Key Lime coordinated with our insurance adjuster, handled the extraction, and filed the title paperwork. We didn't lift a finger.
-        </p>
-        <div class="testimonial-author">
-          <div class="author-init" aria-hidden="true">S</div>
-          <div>
-            <div class="author-name">Sandra K.</div>
-            <div class="author-detail">Fort Lauderdale, FL — Pontoon</div>
-          </div>
-        </div>
-      </div>
-      <div class="testimonial reveal-scale reveal-d2">
-        <p class="testimonial-body">
-          Honest pricing, showed up when they said, no hidden fees at the end. In this business, that's rare. Would use them again without hesitation.
-        </p>
-        <div class="testimonial-author">
-          <div class="author-init" aria-hidden="true">D</div>
-          <div>
-            <div class="author-name">David L.</div>
-            <div class="author-detail">San Diego, CA — 40ft Sailboat</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- ===================== PRICING + FAQ ===================== -->
-<section class="section faq-section" id="faq" aria-labelledby="faq-h2">
-  <div class="section-inner">
-    <div class="faq-layout">
-
-      <!-- Left: pricing -->
-      <div class="faq-pricing">
-        <h2 class="section-title reveal" id="faq-h2">Simple, honest pricing.</h2>
-        <p class="section-desc reveal reveal-d1">No surprises. No hourly rates. One flat quote before we touch anything.</p>
-
-        <div class="pricing-card reveal reveal-d2">
-          <div class="pricing-row">
-            <div class="pricing-label-group">
-              <div class="pricing-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="5" r="2.3"/>
-                  <line x1="12" y1="7.3" x2="12" y2="20.5"/>
-                  <line x1="8" y1="10.5" x2="16" y2="10.5"/>
-                  <path d="M5 13a7 7 0 0 0 14 0"/>
-                </svg>
-              </div>
-              <span class="pricing-label">Starting rate</span>
-            </div>
-            <span class="pricing-val">$50 <span class="pricing-unit">/ ft</span></span>
-          </div>
-          <div class="pricing-divider"></div>
-          <div class="pricing-example">
-            <div class="pricing-ex-row"><span>24ft runabout</span><span class="pricing-ex-val">~$1,200</span></div>
-            <div class="pricing-ex-row"><span>32ft cabin cruiser</span><span class="pricing-ex-val">~$1,600</span></div>
-            <div class="pricing-ex-row"><span>40ft sailboat</span><span class="pricing-ex-val">~$2,000</span></div>
-          </div>
-          <div class="pricing-note">Rates vary by condition, location, and access. In-water extractions and storm jobs are quoted individually. Your quote is locked — no add-ons after the fact.</div>
-          <a href="#quote" class="pricing-highlight">
-            <span>Get your exact quote</span>
-            <svg class="pricing-highlight-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- Right: FAQ accordion -->
-      <div class="faq-list">
-        <h3 class="faq-heading">Common questions</h3>
-        <div class="faq-items">
-
-          <details class="faq-item reveal">
-            <summary class="faq-q">Do I need to have the title?</summary>
-            <div class="faq-a">Having the title makes things faster, but it's not always required. We handle title research and surety bond processes for abandoned or title-less vessels — it's part of what we do. Tell us your situation when you call and we'll advise.</div>
-          </details>
-
-          <details class="faq-item reveal reveal-d1">
-            <summary class="faq-q">What if the boat is sunken or can't be trailered?</summary>
-            <div class="faq-a">That's a specialty of ours. We have the equipment for in-water extractions, grounded vessels, and boats in difficult access locations. It affects the quote but it doesn't affect whether we can help.</div>
-          </details>
-
-          <details class="faq-item reveal reveal-d2">
-            <summary class="faq-q">Do you work with insurance companies?</summary>
-            <div class="faq-a">Yes. For storm damage claims we coordinate directly with adjusters, provide documentation, and handle the timeline around claim approvals. We've done this enough times that we know what insurers need.</div>
-          </details>
-
-          <details class="faq-item reveal reveal-d3">
-            <summary class="faq-q">How fast can you actually show up?</summary>
-            <div class="faq-a">Most jobs are scheduled within 3–7 days of accepting the quote. Storm emergencies and marina-pressure situations move faster. We'll tell you a realistic date on the call — not a vague "soon."</div>
-          </details>
-
-          <details class="faq-item reveal reveal-d4">
-            <summary class="faq-q">What happens to my boat after removal?</summary>
-            <div class="faq-a">Vessels in sellable condition are resold or donated. Non-salvageable boats are properly dismantled and disposed of through licensed facilities. We handle the title surrender and environmental compliance so nothing comes back to you.</div>
-          </details>
-
-          <details class="faq-item reveal reveal-d5">
-            <summary class="faq-q">Is there anything you won't take?</summary>
-            <div class="faq-a">We handle almost everything. Very large commercial vessels (over 80ft) and boats with active hazmat situations may need a different approach — call us and we'll be straight with you about whether we're the right fit.</div>
-          </details>
-
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-<!-- ===================== QUOTE FORM ===================== -->
-<section class="section quote-section" id="quote" aria-labelledby="quote-h2">
-  <div class="section-inner">
-    <div class="quote-layout">
-
-      <!-- Left: photo with text overlay -->
-      <div class="quote-photo">
-        <img src="oldblueboat.png" alt="Abandoned boat on a trailer in overgrown lot" loading="lazy">
-        <div class="quote-photo-overlay" aria-hidden="true"></div>
-        <div class="quote-photo-text">
-          <h2 class="section-title" id="quote-h2">One call. It's gone.</h2>
-          <p class="quote-sub">One call away from never seeing your boat again.</p>
-          <div class="perks">
-            <div class="perk"><div class="perk-dot" aria-hidden="true"></div>Firm price within 24 hours</div>
-            <div class="perk"><div class="perk-dot" aria-hidden="true"></div>We handle all paperwork and title</div>
-            <div class="perk"><div class="perk-dot" aria-hidden="true"></div>Any condition, any size</div>
-            <div class="perk"><div class="perk-dot" aria-hidden="true"></div>No obligation, ever</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right: form -->
-      <div class="form-box" id="form-box">
-        <form id="form-fields" novalidate>
-          <div class="form-title">Request a Quote</div>
-          <p class="form-sub">We'll call you back within 24 hours.</p>
-
-          <p class="chips-label" id="chips-label">Boat type (select all that apply)</p>
-          <div class="chips" role="group" aria-labelledby="chips-label">
-            <button type="button" class="chip" aria-pressed="false" onclick="toggleChip(this)">Powerboat</button>
-            <button type="button" class="chip" aria-pressed="false" onclick="toggleChip(this)">Sailboat</button>
-            <button type="button" class="chip" aria-pressed="false" onclick="toggleChip(this)">Pontoon</button>
-            <button type="button" class="chip" aria-pressed="false" onclick="toggleChip(this)">Cabin Cruiser</button>
-            <button type="button" class="chip" aria-pressed="false" onclick="toggleChip(this)">Commercial</button>
-            <button type="button" class="chip" aria-pressed="false" onclick="toggleChip(this)">Other</button>
-          </div>
-
-          <div class="frow">
-            <div class="fg">
-              <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="f-name" autocomplete="name" required aria-describedby="f-name-err">
-              <span class="field-error" id="f-name-err">Please enter your name.</span>
-            </div>
-            <div class="fg">
-              <label for="f-phone">Phone <span class="req" aria-hidden="true">*</span></label>
-              <input type="tel" id="f-phone" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-err">
-              <span class="field-error" id="f-phone-err">Please enter a valid phone number.</span>
-            </div>
-          </div>
-          <div class="frow">
-            <div class="fg">
-              <label for="f-email">Email (optional)</label>
-              <input type="email" id="f-email" autocomplete="email">
-            </div>
-            <div class="fg">
-              <label for="f-state">State <span class="req" aria-hidden="true">*</span></label>
-              <select id="f-state" required aria-describedby="f-state-err">
-                <option value="">Select state</option>
-                <option>Florida</option>
-                <option>Minnesota</option>
-                <option>California</option>
-              </select>
-              <span class="field-error" id="f-state-err">Please select a state.</span>
-            </div>
-          </div>
-          <div class="frow">
-            <div class="fg">
-              <label for="f-city">City / Marina</label>
-              <input type="text" id="f-city" autocomplete="address-level2" placeholder="e.g. Tampa">
-            </div>
-            <div class="fg">
-              <label for="f-length">Boat Length (ft)</label>
-              <input type="number" id="f-length" inputmode="numeric" min="8" max="200" placeholder="e.g. 28">
-            </div>
-          </div>
-          <div class="frow">
-            <div class="fg full">
-              <label for="f-loc">Where is the boat currently?</label>
-              <select id="f-loc">
-                <option value="">Select location type</option>
-                <option>Marina / Slip</option>
-                <option>Dry storage</option>
-                <option>Private property</option>
-                <option>In the water (floating)</option>
-                <option>Sunken / grounded</option>
-              </select>
-            </div>
-          </div>
-          <div class="frow">
-            <div class="fg full">
-              <label for="f-details">Anything else we should know?</label>
-              <textarea id="f-details" placeholder="Condition, access restrictions, urgency…"></textarea>
-            </div>
-          </div>
-          <button type="submit" class="btn-submit" id="btn-submit">Request My Free Quote</button>
-          <div class="form-error" id="form-error" role="alert"></div>
-          <p class="form-note">
-            By submitting you agree to be contacted about your removal request.
-            Questions? <a href="mailto:keylimemaritime@gmail.com">keylimemaritime@gmail.com</a>
-          </p>
-        </form>
-
-        <div class="success" id="form-success" role="status" tabindex="-1">
-          <div class="success-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-          <h3>You're on our list.</h3>
-          <p>
-            We'll call you within 24 hours with a firm quote. No pressure, no obligation.<br>
-            Need to talk now? <a href="tel:+14244103376" style="color:var(--lime-dark);text-decoration:none;">(424) 410-3376</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- ===================== FOOTER ===================== -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-
-      <div class="footer-brand">
-        <div class="footer-logo-row">
-          <img src="limelogovector-clean.svg" alt="" class="footer-logo-img" aria-hidden="true">
-          <div class="footer-brand-name">
-            <div class="footer-wm-main">Key <em>Lime</em></div>
-            <div class="footer-wm-maritime">Maritime</div>
-          </div>
-        </div>
-        <p>Licensed direct boat removal and disposal across Florida, Minnesota, and California.</p>
-        <div class="footer-addresses-inline">
-          <span>Tampa, FL 33611</span>
-          <span class="footer-addr-sep">·</span>
-          <span>Fort Ripley, MN 56449</span>
-        </div>
-      </div>
-
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="#services">Standard Removal</a></li>
-          <li><a href="#services">In-Water Extraction</a></li>
-          <li><a href="#services">Storm Damage</a></li>
-          <li><a href="#services">Full Disposal</a></li>
-          <li><a href="marine-logistics.html">Marine Logistics &amp; Transport</a></li>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-list">
+          <li><a href="/commercial">Commercial</a></li>
+          <li><a href="/residential">Residential</a></li>
         </ul>
       </div>
-
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="tel:+14244103376">(424) 410-3376</a></li>
-          <li><a href="mailto:keylimemaritime@gmail.com">keylimemaritime@gmail.com</a></li>
-          <li><a href="#quote">Get a Free Quote</a></li>
-          <li><a href="#faq">Pricing &amp; FAQ</a></li>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/privacy">Privacy</a></li>
         </ul>
       </div>
-
-      <div class="footer-col footer-social-col">
-        <h4>Connect</h4>
-        <a class="social-icon" href="https://facebook.com/keylimemaritime" target="_blank" rel="noopener noreferrer" aria-label="Key Lime Maritime on Facebook">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.5-3h-3V8.5c0-.9.25-1.5 1.55-1.5H16.5V4.3c-.3-.05-1.2-.13-2.3-.13-2.3 0-3.9 1.4-3.9 4V10.5H8v3h2.3V21h3.2z"/></svg>
-        </a>
+      <div>
+        <div class="footer-col-title">Find Us</div>
+        <ul class="footer-list">
+          <li><a href="https://www.instagram.com/lunarpainting/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.yelp.com/biz/lunar-painting-laguna-hills" target="_blank" rel="noopener">Yelp</a></li>
+          <li><a href="https://nextdoor.com/pages/lunar-painting-laguna-hills-ca-1/" target="_blank" rel="noopener">Nextdoor</a></li>
+          <li><a href="https://www.bbb.org/us/ca/mission-viejo/profile/painting-contractors/lunar-painting-1126-1000065687" target="_blank" rel="noopener">BBB A+</a></li>
+          <li><a href="https://mapq.st/3Q88fNu" target="_blank" rel="noopener">MapQuest</a></li>
+          <li><a href="https://www.thumbtack.com/ca/laguna-hills/interior-painting/lunar-painting/service/257471021948494995" target="_blank" rel="noopener">Thumbtack</a></li>
+          <li>CA Lic. #1011754</li>
+        </ul>
       </div>
-
     </div>
-
-    <div class="footer-verify-line">
-      <span>Licensed &amp; Verified</span>
-      <span class="footer-verify-sep">·</span>
-      <a href="https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=KEYLIMEMARITIME%20L250001865940&aggregateId=flal-l25000186594-ca8678b2-31aa-4411-85d9-5ab649207ca2&searchTerm=KEY%20LIME%20MARINE%20LLC&listNameOrder=KEYLIMEMARINE%20L110000474401" target="_blank" rel="noopener noreferrer">Sunbiz LLC <svg class="ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 10.5l5-5M6.5 5.5h4v4"/></svg></a>
-      <span class="footer-verify-sep">·</span>
-      <a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=4434746" target="_blank" rel="noopener noreferrer">FMCSA SAFER <svg class="ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 10.5l5-5M6.5 5.5h4v4"/></svg></a>
-      <span class="footer-verify-sep">·</span>
-      <a href="https://loadwrap.com/company/4434746-keylime-maritime-llc" target="_blank" rel="noopener noreferrer">LoadWrap 97/100 <svg class="ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 10.5l5-5M6.5 5.5h4v4"/></svg></a>
-    </div>
-
-    <div class="footer-bottom">
-      <span>© <span id="yr">2026</span> Key Lime Maritime · Licensed Direct Boat Removal Provider</span>
-      <span style="letter-spacing:1px;">FL · MN · CA</span>
-    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">&copy; 2017&ndash;2026 Lunar Painting &nbsp;&middot;&nbsp; Laguna Hills, CA</p>
+    <p class="footer-seo">Commercial painting contractor Orange County CA &middot; Apartment complex painting &middot; HOA painting &middot; Residential painting contractor Los Angeles County</p>
   </div>
 </footer>
-<!-- ===================== JS ===================== -->
+
+</div><!-- /page-body -->
+
+<!-- MOBILE STICKY CALL BAR -->
+<a href="tel:+19495927099" class="sticky-call" aria-label="Call Lunar Painting">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .94h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+  Call (949) 592-7099
+</a>
+
 <script>
-// Graceful photo fallbacks — no image files were included with this
-// build. Swap in the real photos using the filenames already referenced
-// in the markup and this listener stops doing anything on its own.
-(function () {
-  // A broken img has finished loading (complete) but has no pixels
-  // (naturalWidth 0). Checking this immediately catches images whose
-  // error already fired before this script ran; the listener catches
-  // ones still in flight.
-  function isBroken(img) { return img.complete && img.naturalWidth === 0; }
+// ── Clean URL ──
+(function(){ var p=window.location.pathname; if(p==='/index'||p==='/index.html'){history.replaceState(null,'','/');}else if(p.endsWith('.html')){history.replaceState(null,'',p.replace(/\.html$/,''));} })();
 
-  var photoContainers = '.how-photo-strip, .services-visual, .services-img2, .gallery-grid-item';
-  var photoImgs = '.how-photo-strip img, .services-visual img, .services-img2 img, .gallery-grid-item img';
-  document.querySelectorAll(photoImgs).forEach(function (img) {
-    var slot = img.closest(photoContainers);
-    function markFallback() { if (slot) slot.classList.add('img-fallback'); }
-    if (isBroken(img)) markFallback();
-    else img.addEventListener('error', markFallback, { once: true });
-  });
-
-  // Logo mark: no placeholder pattern needed, the text wordmark next to
-  // it already carries the brand — just hide the broken icon.
-  document.querySelectorAll('.nav-logo-img, .footer-logo-img').forEach(function (img) {
-    function hideLogo() { img.style.display = 'none'; }
-    if (isBroken(img)) hideLogo();
-    else img.addEventListener('error', hideLogo, { once: true });
-  });
-})();
-
-document.getElementById('yr').textContent = new Date().getFullYear();
-
-// Nav scroll shadow/opacity
-const nav = document.getElementById('main-nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 48);
+// ── Nav visibility — slides in after user scrolls past hero ──
+var siteNav = document.getElementById('site-nav');
+window.addEventListener('scroll', function(){
+  if(siteNav) siteNav.classList.toggle('visible', window.scrollY > window.innerHeight * 0.7);
 }, { passive: true });
 
-// Hero photo subtle zoom on load
-const heroPhoto = document.getElementById('hero-photo');
-window.addEventListener('load', () => heroPhoto.classList.add('loaded'));
+// ── Reveal on scroll ──
+var obs = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); } });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
 
-// Hamburger
-const hamburger = document.getElementById('hamburger');
-const overlay   = document.getElementById('nav-overlay');
-hamburger.addEventListener('click', () => {
-  const open = overlay.classList.toggle('open');
-  hamburger.classList.toggle('open', open);
-  hamburger.setAttribute('aria-expanded', String(open));
-  document.body.style.overflow = open ? 'hidden' : '';
-});
-overlay.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  overlay.classList.remove('open');
-  hamburger.classList.remove('open');
-  hamburger.setAttribute('aria-expanded', 'false');
-  document.body.style.overflow = '';
-}));
+// ── Red Bar — touch-drag with seamless animation resume ──
+(function () {
+  var inner = document.querySelector('.red-bar-inner');
+  if (!inner) return;
 
-// Smooth scroll with nav offset
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const target = document.querySelector(a.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 88, behavior: 'smooth' });
+  var DURATION = 28;
+  var dragging = false;
+  var directionLocked = false;
+  var isHorizontal = false;
+  var touchStartX = 0, touchStartY = 0;
+  var animStartPx = 0, currentPx = 0;
+
+  function getTranslateX(el) {
+    var t = window.getComputedStyle(el).transform;
+    if (!t || t === 'none') return 0;
+    return new DOMMatrix(t).m41;
+  }
+
+  inner.addEventListener('touchstart', function (e) {
+    dragging = true;
+    directionLocked = false;
+    isHorizontal = false;
+    touchStartX = e.touches[0].clientX;
+    touchStartY = e.touches[0].clientY;
+    animStartPx = getTranslateX(inner);
+    currentPx = animStartPx;
+  }, { passive: true });
+
+  inner.addEventListener('touchmove', function (e) {
+    if (!dragging) return;
+    var dx = e.touches[0].clientX - touchStartX;
+    var dy = e.touches[0].clientY - touchStartY;
+
+    if (!directionLocked && (Math.abs(dx) > 5 || Math.abs(dy) > 5)) {
+      isHorizontal = Math.abs(dx) > Math.abs(dy);
+      directionLocked = true;
+      if (isHorizontal) {
+        inner.style.animation = 'none';
+        inner.style.transform = 'translateX(' + animStartPx + 'px)';
+      }
     }
-  });
-});
 
-// Scroll reveal — several distinct motion styles, one shared observer.
-// Photo wipes observe their unclipped container (.how-photo-strip, .services-figure);
-// the clip itself sits on a child, so the target always has visible area.
-const revealSelector = '.reveal, .reveal-l, .reveal-r, .reveal-scale, .how-photo-strip, .services-figure, .gallery-left, .gallery-right';
-const revealEls = document.querySelectorAll(revealSelector);
-if ('IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  revealEls.forEach(el => revealObserver.observe(el));
-} else {
-  revealEls.forEach(el => el.classList.add('visible'));
-}
+    if (!isHorizontal) return;
+    e.preventDefault();
+    currentPx = animStartPx + dx;
+    inner.style.transform = 'translateX(' + currentPx + 'px)';
+  }, { passive: false });
 
-// Count-up stats in the Credentials section
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function animateCount(el) {
-  const target = parseInt(el.dataset.target, 10);
-  if (reduceMotion || !target) { el.textContent = target || 0; return; }
-  const dur = 1100;
-  const t0 = performance.now();
-  function tick(now) {
-    const p = Math.min((now - t0) / dur, 1);
-    const eased = 1 - Math.pow(1 - p, 3);
-    el.textContent = Math.round(eased * target);
-    if (p < 1) requestAnimationFrame(tick);
+  function resumeAnimation() {
+    if (!dragging) return;
+    dragging = false;
+    if (!isHorizontal) return;
+
+    var halfWidth = inner.scrollWidth / 2;
+    if (halfWidth <= 0) return;
+
+    var pxInCycle = ((-currentPx) % halfWidth + halfWidth) % halfWidth;
+    var progress  = pxInCycle / halfWidth;
+    var delay     = -(progress * DURATION);
+
+    inner.style.transform = '';
+    inner.style.animation  = 'none';
+    void inner.offsetWidth;
+    inner.style.animation      = 'marqueeScroll ' + DURATION + 's linear infinite';
+    inner.style.animationDelay = delay + 's';
   }
-  requestAnimationFrame(tick);
-}
-// Real values ship in the HTML (no-JS, crawlers, link previews); zero them only when we'll count up
-if (!reduceMotion) document.querySelectorAll('.count[data-target]').forEach(el => { el.textContent = '0'; });
-const countObserver = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { animateCount(e.target); countObserver.unobserve(e.target); } });
-}, { threshold: 0.5 });
-document.querySelectorAll('.count[data-target]').forEach(el => countObserver.observe(el));
 
-// Active-section tracking — lights up the current nav link, including inside
-// the mobile menu, so it's clear where you are when you open it
-const sectionIds = ['hero','credentials','how','services','gallery','testimonials','faq','quote'];
-const navLinkMap = {};
-sectionIds.forEach(id => {
-  navLinkMap[id] = [
-    ...document.querySelectorAll(`.nav-links a[href="#${id}"], .nav-overlay a[href="#${id}"]`)
-  ];
-});
-const sectionEls = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
-const sectionObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    const id = entry.target.id;
-    if (entry.isIntersecting) {
-      Object.values(navLinkMap).flat().forEach(a => a.classList.remove('active'));
-      (navLinkMap[id] || []).forEach(a => a.classList.add('active'));
-    }
-  });
-}, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-sectionEls.forEach(el => sectionObserver.observe(el));
+  inner.addEventListener('touchend',    resumeAnimation, { passive: true });
+  inner.addEventListener('touchcancel', resumeAnimation, { passive: true });
+})();
 
-// Chip toggle
-function toggleChip(el) { const on = el.classList.toggle('on'); el.setAttribute('aria-pressed', String(on)); }
-
-// Validation
-function validateField(id, errId, check) {
-  const el = document.getElementById(id);
-  const err = errId ? document.getElementById(errId) : null;
-  const ok = check(el.value.trim());
-  el.classList.toggle('error', !ok);
-  el.setAttribute('aria-invalid', String(!ok));
-  if (err) err.classList.toggle('show', !ok);
-  return ok;
-}
-
-// Main quote form
-async function submitLead() {
-  const nameOk  = validateField('f-name',  'f-name-err',  v => v.length >= 2);
-  const phoneOk = validateField('f-phone', 'f-phone-err', v => /^[\d\s\(\)\-\+\.]{7,}$/.test(v));
-  const stateOk = validateField('f-state', 'f-state-err', v => v !== '');
-  if (!nameOk || !phoneOk || !stateOk) {
-    document.getElementById(!nameOk ? 'f-name' : !phoneOk ? 'f-phone' : 'f-state').focus();
-    return;
-  }
-  const btn = document.getElementById('btn-submit');
-  const formErr = document.getElementById('form-error');
-  formErr.classList.remove('show');
-  btn.disabled = true; btn.textContent = 'Sending…';
-  const chips = [...document.querySelectorAll('.chip.on')].map(c => c.textContent.trim());
-  try {
-    const res  = await fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        access_key:  'f2699280-1aa1-4234-b7cd-acbfd6855ac8',
-        subject:     'Boat Removal Quote — ' + document.getElementById('f-name').value.trim(),
-        from_name:   'Key Lime Maritime Website',
-        name:        document.getElementById('f-name').value.trim(),
-        phone:       document.getElementById('f-phone').value.trim(),
-        email:       document.getElementById('f-email').value || '—',
-        state:       document.getElementById('f-state').value,
-        location:    document.getElementById('f-city').value   || '—',
-        length:      document.getElementById('f-length').value || '—',
-        vessel_loc:  document.getElementById('f-loc').value    || '—',
-        vessel_type: chips.length ? chips.join(', ') : '—',
-        message:     document.getElementById('f-details').value || '—',
-      }),
-    });
-    const data = await res.json();
-    if (data.success) {
-      document.getElementById('form-fields').style.display = 'none';
-      const ok = document.getElementById('form-success');
-      ok.classList.add('show');
-      ok.focus({ preventScroll: true });
-    } else throw new Error(data.message);
-  } catch(err) {
-    formErr.innerHTML = 'Your request didn\'t go through. Try again, or call <a href="tel:+14244103376">(424) 410-3376</a> and we\'ll take it over the phone.';
-    formErr.classList.add('show');
-    btn.disabled = false; btn.textContent = 'Request My Free Quote';
-  }
-}
-
-document.getElementById('form-fields').addEventListener('submit', e => { e.preventDefault(); submitLead(); });
-
-// Live blur validation
-[['f-name','f-name-err', v=>v.length>=2], ['f-phone','f-phone-err', v=>/^[\d\s\(\)\-\+\.]{7,}$/.test(v)], ['f-state','f-state-err', v=>v!=='']].forEach(([id,errId,check]) => {
-  const el = document.getElementById(id);
-  el.addEventListener('blur',  () => validateField(id, errId, check));
-  el.addEventListener('input', () => { el.classList.remove('error'); el.removeAttribute('aria-invalid'); const e = document.getElementById(errId); if(e) e.classList.remove('show'); });
-});
 </script>
+
 </body>
 </html>
